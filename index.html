@@ -1,0 +1,2081 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Placements | Spark IT Training Institute Pune</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800;900&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --orange: #E8581A;
+    --orange-dark: #c94a10;
+    --orange-light: #f97316;
+    --navy: #1a3a5c;
+    --navy-dark: #0f2540;
+    --navy-btn: #1e4976;
+    --white: #ffffff;
+    --bg: #f8f8f8;
+    --text-dark: #222222;
+    --text-gray: #666666;
+    --border: #e5e5e5;
+    --success: #16a34a;
+    --success-bg: #dcfce7;
+    --radius: 6px;
+    --radius-lg: 10px;
+    --font-head: 'Raleway', sans-serif;
+    --font-body: 'Open Sans', sans-serif;
+  }
+  html { scroll-behavior: smooth; }
+  body { font-family: var(--font-body); background: var(--white); color: var(--text-dark); }
+
+  /* ── NAV ── */
+  .logo-img {
+  width:150px;
+  height: 90px;
+  object-fit: contain;
+}
+  nav {
+    background: var(--navy-dark);
+    height: 70px; display: flex; align-items: center;
+    padding: 0 3rem; justify-content: space-between;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    position: sticky; top: 0; z-index: 200;
+  }
+  .nav-logo { display: flex; align-items: center; gap: 6px; text-decoration: none; }
+  .logo-spark { font-family: var(--font-head); font-weight: 900; font-size: 32px; color: var(--text-dark); letter-spacing: -1px; }
+  .logo-spark span { color: var(--orange); }
+  .logo-tagline { font-size: 11px; color: var(--text-gray); font-style: italic; font-weight: 400; margin-top: -4px; display: block; }
+  .nav-links { display: flex; align-items: center; gap: 28px; }
+  .nav-links a { text-decoration: none; color: var( --white); font-size: 15px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; transition: color 0.2s; }
+  .nav-links a:hover, .nav-links a.active { color: var(--orange); }
+  .nav-enroll {
+    background: var(--navy-btn); color: white; border: none;
+    padding: 10px 26px; border-radius: 4px; font-family: var(--font-body);
+    font-weight: 700; font-size: 13px; letter-spacing: 0.5px; cursor: pointer;
+    text-transform: uppercase; transition: background 0.2s; text-decoration: none;
+  }
+  .nav-enroll:hover { background: var(--navy-dark); }
+
+  /* ── HERO ── */
+  .hero {
+    background: var(--orange);
+    padding: 64px 3rem 56px;
+    position: relative; overflow: hidden;
+  }
+  .hero::after {
+    content: '';
+    position: absolute; right: -80px; top: -80px;
+    width: 420px; height: 420px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 50%;
+  }
+  .hero-inner { max-width: 1100px; margin: 0 auto; position: relative; z-index: 1; }
+  .hero-content { max-width: 640px; }
+  .hero-label {
+    display: inline-block; background: rgba(255,255,255,0.2);
+    color: white; font-size: 12px; font-weight: 700; letter-spacing: 2px;
+    text-transform: uppercase; padding: 6px 16px; border-radius: 3px; margin-bottom: 20px;
+  }
+  .hero h1 {
+    font-family: var(--font-head); font-weight: 800;
+    font-size: clamp(2rem, 4.5vw, 3rem);
+    color: white; line-height: 1.2; margin-bottom: 16px;
+  }
+  .hero-sub { color: rgba(255,255,255,0.88); font-size: 17px; line-height: 1.7; margin-bottom: 36px; }
+  .hero-cta-row { display: flex; gap: 14px; flex-wrap: wrap; }
+  .btn-white {
+    background: white; color: var(--orange); border: none;
+    padding: 13px 32px; border-radius: 4px; font-family: var(--font-body);
+    font-weight: 700; font-size: 14px; letter-spacing: 0.5px; text-transform: uppercase;
+    cursor: pointer; transition: all 0.2s;
+  }
+
+
+
+  .hero-flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.hero-content {
+  flex: 1;
+  min-width: 300px;
+}
+
+.hero-image {
+  flex: 1;
+  min-width: 340px;
+  text-align: right;
+}
+.hero-image img {
+  width: 100%;
+  max-width: 650px;
+  height:340px;
+  border-radius: 20px;
+  box-shadow: 0 15px 50px rgba(0,0,0,0.35);
+}
+  .btn-white:hover { background: #f0f0f0; }
+  .btn-outline-white {
+    background: transparent; color: white; border: 2px solid rgba(255,255,255,0.6);
+    padding: 13px 32px; border-radius: 4px; font-family: var(--font-body);
+    font-weight: 700; font-size: 14px; letter-spacing: 0.5px; text-transform: uppercase;
+    cursor: pointer; transition: all 0.2s;
+  }
+  .btn-outline-white:hover { border-color: white; background: rgba(255,255,255,0.1); }
+
+  /* ── STATS BAR ── */
+  .stats-bar { background: var(--navy); padding: 0; }
+  .stats-bar-inner {
+    max-width: 1100px; margin: 0 auto;
+    display: flex; flex-wrap: wrap;
+  }
+  .stat-item {
+    flex: 1; min-width: 150px; padding: 28px 24px;
+    text-align: center; border-right: 1px solid rgba(255,255,255,0.1);
+  }
+  .stat-item:last-child { border-right: none; }
+  .stat-num { font-family: var(--font-head); font-size: 2.4rem; font-weight: 800; color: var(--orange); display: block; }
+  .stat-lbl { font-size: 12px; color: rgba(255,255,255,0.6); text-transform: uppercase; letter-spacing: 1px; margin-top: 4px; }
+
+  /* ── SECTION COMMON ── */
+  .sec { padding: 70px 3rem; }
+  .sec-inner { max-width: 1100px; margin: 0 auto; }
+  .sec-alt { background: var(--bg); }
+  .sec-navy { background: var(--navy); }
+  .sec-orange { background: var(--orange); }
+  .sec-head { text-align: center; margin-bottom: 50px; }
+  .sec-tag {
+    display: inline-block; color: var(--orange); font-size: 25px; font-weight: 900;
+    text-transform: uppercase; letter-spacing: 2.5px; margin-bottom: 10px;
+  }
+  .sec-title {
+    font-family: var(--font-head); font-size: clamp(1.7rem, 3vw, 2.3rem);
+    font-weight: 800; color: var(--navy-dark); margin-bottom: 14px;
+  }
+  
+  .sec-navy .sec-title { color: white; }
+  .sec-title .underline {
+    display: inline-block; position: relative;
+  }
+  .sec-title .underline::after {
+    content: ''; position: absolute; bottom: -6px; left: 0; width: 60%; height: 3px;
+    background: var(--orange);
+  }
+  .sec-sub { color:var(--text-gray); font-size: 15px; max-width: 540px; margin: 0 auto; line-height: 1.7; }
+  .sec-navy .sec-sub { color: rgba(255,255,255,0.6); }
+
+  /* ── COMPANY LOGOS ── */
+  .logos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 16px;
+  }
+  .logo-card {
+    background: white; border: 1.5px solid var(--border); border-radius: var(--radius-lg);
+    padding: 20px 16px; display: flex; align-items: center; justify-content: center;
+    min-height: 80px; transition: all 0.22s; cursor: default;
+  }
+  .logo-card:hover { border-color: var(--orange); box-shadow: 0 4px 16px rgba(232,88,26,0.12); transform: translateY(-2px); }
+  .logo-card img { max-width: 120px; max-height: 42px; object-fit: contain; filter: grayscale(30%); transition: filter 0.2s; }
+  .logo-card:hover img { filter: grayscale(0%); }
+  /* Fallback text logo */
+  .logo-text { font-family: var(--font-head); font-weight: 800; font-size: 15px; color: var(--navy); text-align: center; letter-spacing: -0.3px; }
+  .logo-text small { display: block; font-size: 9px; font-weight: 500; color: var(--text-gray); letter-spacing: 0.5px; margin-top: 2px; }
+ /* ══ COMPANIES MARQUEE ══ */
+  .cmq-wrapper {
+    overflow: hidden;
+    padding: 10px 0 4px;
+  }
+  .cmq-row {
+    overflow: hidden;
+    margin-bottom: 16px;
+  }
+  .cmq-track {
+    display: flex;
+    gap: 16px;
+    width: max-content;
+    align-items: center;
+  }
+  @keyframes cmqRTL {
+    0%   { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+  .cmq-animate {
+    animation: cmqRTL linear infinite;
+  }
+  .cmq-animate:hover { animation-play-state: paused; }
+ 
+  /* Reuse your existing .logo-card style — just set a fixed size */
+  .cmq-track .logo-card {
+    flex-shrink: 0;
+    width: 168px;
+    height: 80px;
+    min-height: unset;
+    padding: 16px 14px;
+  }
+
+  /* ── STUDENT CARDS ── */
+  .students-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+  .s-card {
+    background: white; border: 1.5px solid var(--border); border-radius: var(--radius-lg);
+    overflow: hidden; transition: transform 0.2s, box-shadow 0.22s;
+  }
+  .s-card:hover { transform: translateY(-4px); box-shadow: 0 10px 36px rgba(0,0,0,0.1); }
+  .s-card-top { background: var(--orange); padding: 22px 20px; display: flex; align-items: center; gap: 14px; }
+  .s-avatar {
+    width: 52px; height: 52px; border-radius: 50%; border: 3px solid rgba(255,255,255,0.5);
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--font-head); font-weight: 800; font-size: 18px; color: white; flex-shrink: 0;
+  }
+  .s-name { font-family: var(--font-head); font-weight: 700; font-size: 16px; color: white; }
+  .s-course { font-size: 12px; color: rgba(255,255,255,0.8); margin-top: 3px; }
+  .s-card-body { padding: 18px 20px; }
+  .s-company-name { font-family: var(--font-head); font-weight: 800; font-size: 15px; color: var(--navy); margin-bottom: 3px; }
+  .s-role { font-size: 13px; color: var(--text-gray); margin-bottom: 14px; }
+  .s-bottom { display: flex; align-items: center; justify-content: space-between; }
+  .s-salary {
+    background: var(--success-bg); color: var(--success);
+    border-radius: 3px; padding: 5px 12px; font-size: 13px; font-weight: 700;
+  }
+  .s-batch { font-size: 11px; color: var(--text-gray); background: var(--bg); padding: 5px 10px; border-radius: 3px; font-weight: 600; }
+
+  /* ── PROCESS STEPS ── */
+  .process-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 0; }
+  .p-step {
+    background: white; border: 1.5px solid var(--border); padding: 32px 22px;
+    text-align: center; position: relative;
+  }
+  .p-step:not(:last-child)::after {
+    content: '→'; position: absolute; right: -14px; top: 50%; transform: translateY(-50%);
+    width: 28px; height: 28px; background: var(--orange); color: white;
+    border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    font-size: 13px; z-index: 2; line-height: 28px; text-align: center;
+  }
+  .p-num {
+    width: 48px; height: 48px; background: var(--orange); color: white; border-radius: 50%;
+    font-family: var(--font-head); font-weight: 800; font-size: 18px;
+    display: flex; align-items: center; justify-content: center; margin: 0 auto 16px;
+  }
+  .p-title { font-family: var(--font-head); font-weight: 700; font-size: 14px; color: var(--navy); margin-bottom: 8px; }
+  .p-desc { font-size: 13px; color: var(--text-gray); line-height: 1.6; }
+
+  /* See More Button */
+.see-more-wrap { text-align: center; margin-top: 44px; }
+.see-more-btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: #E8581A; color: white;
+  padding: 15px 40px; border-radius: 4px;
+  font-family: 'Raleway', sans-serif; font-weight: 700; font-size: 16px;
+  letter-spacing: 0.5px; text-decoration: none; text-transform: uppercase;
+  transition: all 0.25s; box-shadow: 0 4px 20px rgba(232,88,26,0.35);
+}
+
+.see-more-btn:hover {
+  background: #c94a10;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px rgba(232,88,26,0.45);
+}
+.see-more-btn svg { transition: transform 0.25s; }
+.see-more-btn:hover svg { transform: translateX(4px); }
+.see-more-sub { margin-top: 14px; font-size: 13px; color: #666666; }
+
+#studentsGrid {
+  display: none;
+  margin-top: 40px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.4s ease;
+}
+
+#studentsGrid.show {
+  display: grid;
+  opacity: 1;
+  transform: translateY(0);
+}
+  /* ── COURSES ── */
+  .courses-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 18px; }
+ .c-card {
+  background: white;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px 20px;
+  text-align: center;   /* Center everything */
+  transition: all 0.25s;
+}
+
+.c-card:hover {
+  border-color: var(--orange);
+  box-shadow: 0 6px 22px rgba(232,88,26,0.15);
+  transform: translateY(-4px);
+}
+
+.c-icon-wrap {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 14px;  /* center horizontally */
+  border-radius: 50%;
+  background: #FFF0EA;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+}
+
+.c-name {
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--navy);
+}
+  .c-placed { font-size: 12px; color: var(--text-gray); }
+  .c-placed strong { color: var(--success); font-weight: 700; }
+
+  * ══════════════════════════════════════
+   MARQUEE — PLACED STUDENTS PHOTOS
+══════════════════════════════════════ */
+:root {
+  --navy: #0a1f44; /* or any color you want */
+} 
+.marquee-section { background: var(--navy) ; padding: 56px 0; overflow: hidden; }
+.marquee-head { text-align: center; margin-bottom: 36px; padding: 0 3rem; }
+.marquee-head h2 { font-family: var(--font-head); font-size: clamp(1.5rem, 2.5vw, 2rem); font-weight: 800; color: white; margin-bottom: 8px; }
+.marquee-head p { color: rgba(255,255,255,0.55); font-size: 14px; }
+.marquee-track-wrap { overflow: hidden; }
+.marquee-track {
+  display: flex; gap: 20px;
+  animation: marqueeScroll 32s linear infinite;
+  width: max-content;
+}
+.marquee-track:hover { animation-play-state: paused; }
+@keyframes marqueeScroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.marquee-card {
+  flex-shrink: 0;
+  width: 380px;           /* wider card to match landscape image */
+  height: 215px;          /* 16:9 ratio */
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+.marquee-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;   /* center, not top — it's a landscape banner */
+  display: block;
+  filter: grayscale(20%);
+  transition: filter 0.3s;
+}
+
+.marquee-overlay {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.65) 0%, transparent 60%);
+  padding: 20px 14px 12px;
+  transform: translateY(0);   /* always visible since name is already in image */
+  transition: opacity 0.3s;
+}
+.marquee-card:hover img { filter: grayscale(0%); }
+
+.marquee-card:hover .marquee-overlay { transform: translateY(0); }
+.marquee-overlay .m-name { font-family: var(--font-head); font-weight: 800; font-size: 14px; color: white; display: block; }
+.marquee-overlay .m-role { font-size: 11px; color: rgba(255,255,255,0.85); display: block; margin-top: 2px; }
+ 
+/* ══ PLACED STUDENTS PHOTO GRID ══ */
+  .photo-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-bottom: 40px;
+  }
+  .photo-card {
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 3px 16px rgba(0,0,0,0.12);
+    transition: transform 0.25s, box-shadow 0.25s;
+    aspect-ratio: 1 / 1;
+    background: #eee;
+  }
+  .photo-card:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 12px 36px rgba(232,88,26,0.22);
+    z-index: 2;
+  }
+  .photo-card img {
+    width: 100%; height: 100%;
+    object-fit: cover; object-position: top;
+    display: block;
+    transition: transform 0.4s;
+  }
+  .photo-card:hover img { transform: scale(1.04); }
+  .photo-shine {
+    position: absolute; inset: 0;
+    background: linear-gradient(135deg, rgba(255,255,255,0.08) 0%, transparent 60%);
+    pointer-events: none;
+  }
+ 
+  /* Stats strip below the grid */
+  .grid-stats-strip {
+    display: flex; align-items: center; justify-content: center;
+    gap: 0; flex-wrap: wrap;
+    background: var(--navy); border-radius: 10px;
+    padding: 28px 32px;
+  }
+
+ /* ── TESTIMONIALS ── */
+  .t-card {
+    background: white; border: 1.5px solid var(--border); border-radius: var(--radius-lg);
+    padding: 18px 18px 18px 18px;
+    display: flex; flex-direction: column;
+    transition: transform 0.2s, box-shadow 0.2s;
+    position: relative;
+  }
+  .t-card:hover { transform: translateY(-4px); box-shadow: 0 10px 32px rgba(0,0,0,0.09); }
+  .t-stars { color: var(--orange); font-size: 14px; letter-spacing: 1.5px; margin-bottom: 8px; }
+  .t-text { font-size: 13px; color: #444; line-height: 1.7; flex: 1; margin-bottom: 12px; }
+  .t-foot { display: flex; align-items: center; gap: 10px; border-top: 1px solid var(--border); padding-top: 12px; }
+  .t-av { width: 38px; height: 38px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: var(--font-head); font-weight: 800; font-size: 13px; color: white; flex-shrink: 0; }
+  .t-name { font-family: var(--font-head); font-weight: 700; font-size: 13px; color: var(--navy); }
+  .t-info { font-size: 11px; color: var(--text-gray); margin-top: 2px; }
+
+  /* ── CTA ── */
+  .cta-inner { max-width: 700px; margin: 0 auto; text-align: center; }
+  .cta-inner h2 { font-family: var(--font-head); font-weight: 800; font-size: clamp(1.8rem,3.5vw,2.6rem); color: white; margin-bottom: 16px; }
+  .cta-inner p { color: rgba(255,255,255,0.8); font-size: 17px; margin-bottom: 36px; line-height: 1.7; }
+  .cta-btns { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+  .cta-note { color: rgba(255,255,255,0.5); font-size: 13px; margin-top: 22px; }
+
+  /* ── FOOTER ── */
+  footer { background: var(--navy-dark); padding: 36px 3rem; }
+  .footer-inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 20px; }
+  .footer-logo-text { font-family: var(--font-head); font-weight: 900; font-size: 24px; color: white; letter-spacing: -0.5px; }
+  .footer-logo-text span { color: var(--orange); }
+  .footer-links { display: flex; gap: 22px; flex-wrap: wrap; }
+  .footer-links a { color: rgba(255,255,255,0.45); font-size: 13px; text-decoration: none; transition: color 0.2s; text-transform: uppercase; letter-spacing: 0.4px; font-weight: 600; }
+  .footer-links a:hover { color: var(--orange); }
+  .footer-copy { text-align: center; padding-top: 24px; color: rgba(255,255,255,0.2); font-size: 12px; border-top: 1px solid rgba(255,255,255,0.06); margin-top: 24px; max-width: 1100px; margin-left: auto; margin-right: auto; }
+
+  .footer-social {
+  display: flex;
+  gap: 15px;
+}
+
+.footer-social a {
+  color: #fff;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.footer-social a:hover {
+  color: #ff4d4d; /* change hover color if needed */
+  transform: scale(1.2);
+}
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 768px) {
+    nav { padding: 0 1.2rem; }
+    .nav-links { display: none; }
+    .hero { padding: 48px 1.2rem 44px; }
+    .sec { padding: 50px 1.2rem; }
+    .stats-bar-inner { flex-direction: column; }
+    .stat-item { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .process-steps { grid-template-columns: 1fr; }
+    .p-step:not(:last-child)::after { right: 50%; bottom: -14px; top: auto; transform: translateX(50%) rotate(90deg); }
+    footer { padding: 28px 1.2rem; }
+  }
+  @media (max-width: 768px) {
+  .hero-flex {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-image {
+    text-align: center;
+    margin-top: 20px;
+  }
+}
+
+
+/* ── PHOTO MARQUEE (Success Stories) ── */
+  .photo-marquee-section { overflow: hidden; margin-bottom: 40px; }
+  .photo-marquee-wrap { overflow: hidden; }
+  .photo-marquee-track {
+    display: flex;
+    gap: 18px;
+    width: max-content;
+  }
+  .photo-marquee-track .photo-card {
+    flex-shrink: 0;
+    width: 220px;
+    height: 220px;
+    aspect-ratio: unset;
+  }
+  @keyframes photoLTR {
+    0%   { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+  @keyframes photoRTL {
+    0%   { transform: translateX(-50%); }
+    100% { transform: translateX(0); }
+  }
+  .photo-marquee-ltr { animation: photoLTR 28s linear infinite; }
+  .photo-marquee-rtl { animation: photoLTR 28s linear infinite; }
+  .photo-marquee-ltr:hover,
+  .photo-marquee-rtl:hover { animation-play-state: paused; }
+
+
+
+/* ── TESTIMONIALS MARQUEE ── */
+  .t-marquee-outer { overflow: hidden; margin-bottom: 40px; }
+  .t-marquee-wrap { overflow: visible; padding-top: 26px; }
+  .t-marquee-track {
+    display: flex;
+    gap: 20px;
+    width: max-content;
+    align-items: flex-start;
+  }
+  .t-marquee-track .t-card {
+    flex-shrink: 0;
+    width: 300px;
+    padding-top: 44px;
+  }
+  /* Google-style avatar — floats above card top-left */
+  .t-card-avatar {
+    position: absolute;
+    top: -22px;
+    left: 16px;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-head);
+    font-weight: 800;
+    font-size: 15px;
+    color: white;
+    z-index: 3;
+  }
+  @keyframes tRTL {
+    0%   { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+  .t-marquee-rtl { animation: tRTL 52s linear infinite; }
+  .t-marquee-rtl:hover { animation-play-state: paused; }
+
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">
+  <img src="./Images/SPARK LOGO.png" alt="Spark IT Logo" class="logo-img">
+</a>
+  <div class="nav-links">
+    <a href="#" class="active">Placements</a>
+    <a href="#students">Testimonials</a>
+    <a href="#enquire">Contact</a>
+  </div>
+  <a href="#enquire" class="nav-enroll">Enroll Now</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+
+    <div class="hero-flex">
+
+      <!-- LEFT CONTENT (same as yours) -->
+      <div class="hero-content">
+        <div class="hero-label">Placement Record</div>
+        <h1>From Training to Placement <br>We Make It Happen</h1>
+        <p class="hero-sub">
+          7000+ students trained, Industry-focused training, Learn in-demand skills,
+          work on real projects, and get placed in top companies with our expert guidance.
+        </p>
+
+        <div class="hero-cta-row">
+          <button class="btn-white" onclick="document.getElementById('enquire').scrollIntoView({behavior:'smooth'})">Enquire Now</button>
+          <button class="btn-outline-white" onclick="document.getElementById('students').scrollIntoView({behavior:'smooth'})">View Placed Students</button>
+        </div>
+      </div>
+
+      <!-- RIGHT IMAGE -->
+      <div class="hero-image">
+        <img src="./Images/banner.png" alt="Student Learning">
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="stats-bar-inner">
+    <div class="stat-item">
+      <span class="stat-num" id="c1">0+</span>
+      <span class="stat-lbl">Trained Students</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num" id="c2">0+</span>
+      <span class="stat-lbl">Hiring Companies</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num" id="c3">0+</span>
+      <span class="stat-lbl">Graduate Students Trained</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num" id="c4">0+</span>
+      <span class="stat-lbl">UG Students Trained</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num" id="c5">0+</span>
+      <span class="stat-lbl">Professional Trained</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num" id="c6">0+</span>
+      <span class="stat-lbl">Students Placed</span>
+    </div>
+     <div class="stat-item">
+      <span class="stat-num" id="c7">0</span>
+      <span class="stat-lbl">Placement Ratio</span>
+    </div>
+  </div>
+</div>
+
+<!-- PLACEMENT PROCESS -->
+<div class="sec sec-alt">
+  <div class="sec-inner">
+    <div class="sec-head">
+      <div class="sec-tag">How We Prepare Our Students For Placement</div>
+      <!-- <div class="sec-title">How We Prepare Our Students For Placement</div> -->
+      <p class="sec-sub">We guide you step-by-step from training to placement with real skills and interview preparation.</p>
+    </div>
+    <div class="process-steps">
+      <div class="p-step">
+        <div class="p-num">1</div>
+        <div class="p-title">Industry-Ready Training</div>
+        <div class="p-desc">Learn from basics to advanced with hands-on projects and real-world practical experience.</div>
+      </div>
+      <div class="p-step">
+        <div class="p-num">2</div>
+        <div class="p-title">Daily Practice & Tasks</div>
+        <div class="p-desc">Enhance your learning with regular tasks and consistent practice.</div>
+      </div>
+      <div class="p-step">
+        <div class="p-num">3</div>
+        <div class="p-title">Real-Time Projects</div>
+        <div class="p-desc">Gain hands-on experience by working on industry-based real-world projects.</div>
+      </div>
+      <div class="p-step">
+        <div class="p-num">4</div>
+        <div class="p-title">Module-wise Assessment & Mock Interviews</div>
+        <div class="p-desc">Evaluate your learning after every module with tests and real interview practice.</div>
+      </div>
+      <div class="p-step">
+        <div class="p-num">5</div>
+        <div class="p-title">Soft Skills, Resume Building & Interview Preparation</div>
+        <div class="p-desc">Enhance your communication, confidence, and interview skills to crack HR and technical rounds.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- COMPANY LOGOS SECTION -->
+<div class="sec" id="companies">
+  <div class="sec-inner">
+    <div class="sec-head">
+      <div class="sec-tag">Top Hiring Companies</div>
+      <div class="sec-title"><span class="underline">Our students working with companies</span></div>
+      <p class="sec-sub">From Fortune 500 MNCs to Pune's top product companies — our alumni work everywhere.</p>
+    </div>
+  </div>
+ 
+  <div class="cmq-wrapper">
+ 
+    <!-- ── ROW 1 ── -->
+    <div class="cmq-row">
+      <div class="cmq-track cmq-animate" style="animation-duration:30s;">
+        <div class="logo-card"><img src="./Images/logo-new/globant.jpg"    alt="Globant"></div>
+        <div class="logo-card"><img src="Images/logo-new/infosys.jpg"      alt="Infosys"></div>
+        <div class="logo-card"><img src="Images/logo-new/harbinger.jpg"    alt="Harbinger"></div>
+        <div class="logo-card"><img src="Images/logo-new/hsbc1.jpg"        alt="HSBC"></div>
+        <div class="logo-card"><img src="Images/logo-new/kpit.jpg"         alt="KPIT"></div>
+        <div class="logo-card"><img src="Images/logo-new/logo11.jpg"       alt="Syntel"></div>
+        <div class="logo-card"><img src="Images/logo-new/logo13.jpg"       alt="Cognizant"></div>
+        <div class="logo-card"><img src="Images/logo-new/logo15.jpg"       alt="Amdocs"></div>
+        <div class="logo-card"><img src="Images/logo-new/logo16.jpg"       alt="Winsoft"></div>
+        <div class="logo-card"><img src="./Images/logo-new/mphasis.png"    alt="Mphasis"></div>
+         <div class="logo-card"><img src="./Images/logo-new/Innover.png"    alt="Mphasis"></div>
+         <div class="logo-card"><img src="./Images/logo-new/alcea.png"    alt="alcea"></div>
+         <div class="logo-card"><img src="./Images/logo-new/data_dynamics.png"    alt="dataDynamics"></div>
+         <div class="logo-card"><img src="./Images/logo-new/pubmighty-web.png"    alt="pubmighty"></div>
+        <!-- duplicates for seamless loop -->
+        <div class="logo-card"><img src="./Images/logo-new/globant.jpg"    alt="Globant"></div>
+        <div class="logo-card"><img src="Images/logo-new/infosys.jpg"      alt="Infosys"></div>
+        <div class="logo-card"><img src="Images/logo-new/harbinger.jpg"    alt="Harbinger"></div>
+        <div class="logo-card"><img src="Images/logo-new/hsbc1.jpg"        alt="HSBC"></div>
+        <div class="logo-card"><img src="Images/logo-new/kpit.jpg"         alt="KPIT"></div>
+        <div class="logo-card"><img src="Images/logo-new/logo11.jpg"       alt="Syntel"></div>
+        <div class="logo-card"><img src="Images/logo-new/logo13.jpg"       alt="Cognizant"></div>
+        <div class="logo-card"><img src="Images/logo-new/logo15.jpg"       alt="Amdocs"></div>
+        <div class="logo-card"><img src="Images/logo-new/logo16.jpg"       alt="Winsoft"></div>
+        <div class="logo-card"><img src="./Images/logo-new/mphasis.png"    alt="Mphasis"></div>
+        <div class="logo-card"><img src="./Images/logo-new/thinktive.png"    alt="thinktive"></div>
+        <div class="logo-card"><img src="./Images/logo-new/alcea.png"    alt="alciea"></div>
+      </div>
+    </div>
+ 
+    <!-- ── ROW 2 ── -->
+    <div class="cmq-row">
+      <div class="cmq-track cmq-animate" style="animation-duration:38s;">
+        <div class="logo-card"><img src="./Images/logo-new/logo17.jpg"     alt="Zensar"></div>
+        <div class="logo-card"><img src="./Images/logo-new/logo23.jpg"     alt="Persistent"></div>
+        <div class="logo-card"><img src="./Images/logo-new/logo24.jpg"     alt="Mindtree"></div>
+        <div class="logo-card"><img src="./Images/logo-new/logo26.jpg"     alt="SP Soft"></div>
+        <div class="logo-card"><img src="./Images/logo-new/logo27.jpg"     alt="Synechron"></div>
+        <div class="logo-card"><img src="./Images/logo-new/logo9.jpg"      alt="Accenture"></div>
+        <div class="logo-card"><img src="./Images/logo-new/logo8.jpg"      alt="Cybage"></div>
+        <div class="logo-card"><img src="./Images/logo-new/logo6.jpg"      alt="Capita"></div>
+        <div class="logo-card"><img src="./Images/logo-new/logo5.jpg"      alt="Paytm"></div>
+        <div class="logo-card"><img src="./Images/logo-new/logo30.jpg"     alt="BMC"></div>
+        <!-- duplicates -->
+        <div class="logo-card"><img src="./Images/logo-new/logo17.jpg"     alt="Zensar"></div>
+        <div class="logo-card"><img src="./Images/logo-new/logo23.jpg"     alt="Persistent"></div>
+        <div class="logo-card"><img src="./Images/logo-new/logo24.jpg"     alt="Mindtree"></div>
+        <div class="logo-card"><img src="./Images/logo-new/logo26.jpg"     alt="SP Soft"></div>
+        <div class="logo-card"><img src="./Images/logo-new/logo27.jpg"     alt="Synechron"></div>
+        <div class="logo-card"><img src="./Images/logo-new/logo9.jpg"      alt="Accenture"></div>
+        <div class="logo-card"><img src="./Images/logo-new/logo8.jpg"      alt="Cybage"></div>
+        <div class="logo-card"><img src="./Images/logo-new/logo6.jpg"      alt="Capita"></div>
+        <div class="logo-card"><img src="./Images/logo-new/logo5.jpg"      alt="Paytm"></div>
+        <div class="logo-card"><img src="./Images/logo-new/logo30.jpg"     alt="BMC"></div>
+      </div>
+    </div>
+ 
+    <!-- ── ROW 3 ── -->
+    <div class="cmq-row">
+      <div class="cmq-track cmq-animate" style="animation-duration:34s;">
+        <div class="logo-card"><img src="./Images/logo-new/logo32.jpg"     alt="Company"></div>
+        <div class="logo-card"><img src="./Images/logo-new/logo34.jpg"     alt="Company"></div>
+        <div class="logo-card"><img src="./Images/logo-new/pawar.png"      alt="Pawar"></div>
+        <div class="logo-card"><img src="./Images/logo-new/lentra.png"     alt="Lentra"></div>
+        <div class="logo-card"><img src="./Images/logo-new/cybermate.png"  alt="Cybermate"></div>
+        <div class="logo-card"><img src="./Images/logo-new/yash.png"       alt="Yash"></div>
+        <div class="logo-card"><img src="./Images/logo-new/atos.png"       alt="Atos"></div>
+        <div class="logo-card"><img src="./Images/logo-new/capgemini.svg"  alt="Capgemini"></div>
+        <div class="logo-card"><img src="./Images/logo-new/here.png"       alt="HERE"></div>
+        <div class="logo-card"><img src="Images/logo-new/logo13.jpg"       alt="Cognizant"></div>
+        <!-- duplicates -->
+        <div class="logo-card"><img src="./Images/logo-new/logo32.jpg"     alt="Company"></div>
+        <div class="logo-card"><img src="./Images/logo-new/logo34.jpg"     alt="Company"></div>
+        <div class="logo-card"><img src="./Images/logo-new/pawar.png"      alt="Pawar"></div>
+        <div class="logo-card"><img src="./Images/logo-new/lentra.png"     alt="Lentra"></div>
+        <div class="logo-card"><img src="./Images/logo-new/cybermate.png"  alt="Cybermate"></div>
+        <div class="logo-card"><img src="./Images/logo-new/yash.png"       alt="Yash"></div>
+        <div class="logo-card"><img src="./Images/logo-new/atos.png"       alt="Atos"></div>
+        <div class="logo-card"><img src="./Images/logo-new/capgemini.svg"  alt="Capgemini"></div>
+        <div class="logo-card"><img src="./Images/logo-new/here.png"       alt="HERE"></div>
+        <div class="logo-card"><img src="Images/logo-new/logo13.jpg"       alt="Cognizant"></div>
+      </div>
+    </div>
+ 
+  </div><!-- end cmq-wrapper -->
+</div><!-- end #companies -->
+
+<!-- ══ MARQUEE — PLACED STUDENTS PHOTOS ══ -->
+<div class="marquee-section">
+  <div class="marquee-head">
+    <div class="sec-tag" style="color:#FF9A74;">Our Alumni</div>
+    <p>Every face here is a success story from Spark IT Training Institute, Pune</p>
+  </div>
+  <div class="marquee-track-wrap">
+    <div class="marquee-track" id="marqueeTrack">
+       <!-- Placement images -->
+      <div class="marquee-card"><img src="./Images/Placement_Marquee/Abhay-Dasondhi.png" alt="Placed Student"><div class="marquee-overlay"><span class="m-name">Spark IT Alumni</span><span class="m-role">Successfully Placed</span></div></div>
+      <div class="marquee-card"><img src="./Images/Placement_Marquee/Anita-Pohane.png" alt="Placed Student"><div class="marquee-overlay"><span class="m-name">Spark IT Alumni</span><span class="m-role">Successfully Placed</span></div></div>
+      <div class="marquee-card"><img src="./Images/Placement_Marquee/Apeksha-Kale.png" alt="Placed Student"><div class="marquee-overlay"><span class="m-name">Spark IT Alumni</span><span class="m-role">Successfully Placed</span></div></div>
+      <div class="marquee-card"><img src="./Images/Placement_Marquee/ashish-padyal.png" alt="Placed Student"><div class="marquee-overlay"><span class="m-name">Spark IT Alumni</span><span class="m-role">Successfully Placed</span></div></div>
+      <div class="marquee-card"><img src="./Images/Placement_Marquee/Ashwini-Ghorpade.png" alt="Placed Student"><div class="marquee-overlay"><span class="m-name">Spark IT Alumni</span><span class="m-role">Successfully Placed</span></div></div>
+      <div class="marquee-card"><img src="./Images/Placement_Marquee/Avadhut-Lakule.png" alt="Placed Student"><div class="marquee-overlay"><span class="m-name">Spark IT Alumni</span><span class="m-role">Successfully Placed</span></div></div>
+
+       <div class="marquee-card"><img src="./Images/Placement_Marquee/Chandrakant-Shinde_TV.png" alt="Placed Student"><div class="marquee-overlay"><span class="m-name">Spark IT Alumni</span><span class="m-role">Successfully Placed</span></div></div>
+      <div class="marquee-card"><img src="./Images/Placement_Marquee/Geeta-Lambe.png" alt="Placed Student"><div class="marquee-overlay"><span class="m-name">Spark IT Alumni</span><span class="m-role">Successfully Placed</span></div></div>
+      <div class="marquee-card"><img src="./Images/Placement_Marquee/Kaveri-Sable.png" alt="Placed Student"><div class="marquee-overlay"><span class="m-name">Spark IT Alumni</span><span class="m-role">Successfully Placed</span></div></div>
+      <div class="marquee-card"><img src="./Images/Placement_Marquee/Mehulkumar-Dubey.png" alt="Placed Student"><div class="marquee-overlay"><span class="m-name">Spark IT Alumni</span><span class="m-role">Successfully Placed</span></div></div>
+      <div class="marquee-card"><img src="./Images/Placement_Marquee/Neelam_Rasal_TV.png" alt="Placed Student"><div class="marquee-overlay"><span class="m-name">Spark IT Alumni</span><span class="m-role">Successfully Placed</span></div></div>
+      <div class="marquee-card"><img src="./Images/Placement_Marquee/Onkar-Vidhate.png" alt="Placed Student"><div class="marquee-overlay"><span class="m-name">Spark IT Alumni</span><span class="m-role">Successfully Placed</span></div></div>
+    </div>
+
+
+<!-- PLACED STUDENTS -->
+<div class="sec sec-alt" id="students">
+  <div class="sec-inner">
+    <div class="sec-head">
+      <div class="sec-tag">Success Stories</div>
+      <div class="sec-title"><span class="underline">Our Placed Students</span></div>
+      <p class="sec-sub">Real students from Spark IT Training. Real companies. Real packages.</p>
+    </div>
+    <!-- Photo Marquee — 2 Rows -->
+    <div class="photo-marquee-section">
+      <!-- Row 1: left to right -->
+      <div class="photo-marquee-wrap">
+        <div class="photo-marquee-track photo-marquee-ltr">
+          <div class="photo-card"><img src="./Images/Placement Images/1.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+          <div class="photo-card"><img src="./Images/Placement Images/3.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+          <div class="photo-card"><img src="./Images/Placement Images/4.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+          <div class="photo-card"><img src="./Images/Placement Images/5.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+          <div class="photo-card"><img src="./Images/Placement Images/6.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+          <div class="photo-card"><img src="./Images/Placement Images/7.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+          <div class="photo-card"><img src="./Images/Placement Images/8.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+          <div class="photo-card"><img src="./Images/Placement Images/9.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+          <!-- duplicate for seamless loop -->
+          <div class="photo-card"><img src="./Images/Placement Images/1.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+          <div class="photo-card"><img src="./Images/Placement Images/3.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+          <div class="photo-card"><img src="./Images/Placement Images/4.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+          <div class="photo-card"><img src="./Images/Placement Images/5.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+          <div class="photo-card"><img src="./Images/Placement Images/6.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+          <div class="photo-card"><img src="./Images/Placement Images/7.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+          <div class="photo-card"><img src="./Images/Placement Images/8.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+          <div class="photo-card"><img src="./Images/Placement Images/9.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+        </div>
+      </div>
+      <!-- Row 2: right to left -->
+      <div class="photo-marquee-wrap" style="margin-top: 50px;">
+        <div class="photo-marquee-track photo-marquee-rtl">
+          <div class="photo-card"><img src="./Images/Placement Images/10.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+          <div class="photo-card"><img src="./Images/Placement Images/11.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+          <div class="photo-card"><img src="./Images/Placement Images/12.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+          <div class="photo-card"><img src="./Images/Placement Images/13.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+          <div class="photo-card"><img src="./Images/Placement Images/14.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+          <div class="photo-card"><img src="./Images/Placement Images/15.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+          <div class="photo-card"><img src="./Images/Placement Images/16.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+          <div class="photo-card"><img src="./Images/Placement Images/17.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+          <!-- duplicate for seamless loop -->
+          <div class="photo-card"><img src="./Images/Placement Images/10.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+          <div class="photo-card"><img src="./Images/Placement Images/11.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+          <div class="photo-card"><img src="./Images/Placement Images/12.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+          <div class="photo-card"><img src="./Images/Placement Images/13.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+          <div class="photo-card"><img src="./Images/Placement Images/14.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+          <div class="photo-card"><img src="./Images/Placement Images/15.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+          <div class="photo-card"><img src="./Images/Placement Images/16.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+          <div class="photo-card"><img src="./Images/Placement Images/17.png" alt="Placed Student" loading="lazy"><div class="photo-shine"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- See More Button -->
+<div class="see-more-wrap" id="seeMoreWrap">
+  <a href="javascript:void(0)" class="see-more-btn" onclick="showStudentsSection()">
+    See More Success Stories
+  </a>
+  <p class="see-more-sub">Read the full stories of our placed students — in their own words</p>
+</div>
+
+<!-- for many more -->
+ <div id="moreText" style="display:none; text-align:center; margin-top:30px;">
+  <h2 style="font-family:'Raleway'; font-weight:800; color:#1a3a5c;">
+    And Many More Success Stories...
+  </h2>
+</div>
+<!-- students grid -->
+    <div class="students-grid" id="studentsGrid"></div>
+    <!----see less button-->
+    <div class="see-more-wrap" id="seeLessWrap" style="display:none;">
+  <a href="javascript:void(0)" class="see-more-btn" onclick="hideStudentsSection()">
+    See Less
+  </a>
+</div>
+  </div>
+</div>
+
+
+<!-- TESTIMONIALS -->
+<div class="sec" id="testimonials">
+  <div class="sec-inner">
+    <div class="sec-head">
+      <div class="sec-tag">Student Voices</div>
+      <div class="sec-title" style="color: var(--white);"><span class="underline">What Our Placed Students Say</span></div>
+      <p class="sec-sub" style="color:var(--text-gray)">Straight from our alumni — in their own words.</p>
+    </div>
+
+    <!-- SINGLE ROW MARQUEE — all reviews, right to left -->
+    <div class="t-marquee-outer">
+      <div class="t-marquee-wrap">
+        <div class="t-marquee-track t-marquee-rtl">
+
+          <div class="t-card">
+            <div class="t-card-avatar" style="background:var(--orange);">AP</div>
+            <div class="t-stars">★★★★★</div>
+            <p class="t-text">I have done a Software Testing Course from SPARK institute. SPARK is one of the best institutes for training and placement with good Faculty and infrastructure. I got placement in Accenture as a software tester.</p>
+            <div class="t-foot">
+              <div><div class="t-name">Anita Pohane</div><div class="t-info">Software Tester · Accenture</div></div>
+            </div>
+          </div>
+
+          <div class="t-card">
+            <div class="t-card-avatar" style="background:var(--navy);">MP</div>
+            <div class="t-stars">★★★★★</div>
+            <p class="t-text">Thanks to the placement department of Spark for providing me this opportunity. The faculty &amp; management staff is very co-operative. I completed my iPhone Development training and got placed in Devman Technologies as an iOS developer.</p>
+            <div class="t-foot">
+              <div><div class="t-name">Mayuri Patil</div><div class="t-info">iOS Developer · Devman Technologies</div></div>
+            </div>
+          </div>
+
+          <div class="t-card">
+            <div class="t-card-avatar" style="background:#1D4ED8;">AP</div>
+            <div class="t-stars">★★★★★</div>
+            <p class="t-text">I completed a course in Android App Development from SPARK Institute and got placement in Cue Corp Technology. The Faculty and Management staff are very co-operative. Thankful to the Developer faculty for building my career.</p>
+            <div class="t-foot">
+              <div><div class="t-name">Ashish Padyal</div><div class="t-info">Android Developer · Cue Corp Tech</div></div>
+            </div>
+          </div>
+
+          <div class="t-card">
+            <div class="t-card-avatar" style="background:#7C3AED;">AT</div>
+            <div class="t-stars">★★★★★</div>
+            <p class="t-text">I am lucky to have my training at this institute. It was enjoyable with great discussions with faculty and peers. Overall this is an excellent institute to recommend to others. My heartfelt thanks to SPARK.I Recommend to Everyone.</p>
+            <div class="t-foot">
+              <div><div class="t-name">Atul Pawar</div><div class="t-info">Web Developer · Pawar Technologies</div></div>
+            </div>
+          </div>
+
+          <div class="t-card">
+            <div class="t-card-avatar" style="background:#059669;">AM</div>
+            <div class="t-stars">★★★★★</div>
+            <p class="t-text">I would like to thank SPARK for my placement. I came here for a transition from banking to IT. The tutorials were extremely helpful in clearing my written exam. Special thanks to the faculty for providing the best knowledge.</p>
+            <div class="t-foot">
+              <div><div class="t-name">Ameen</div><div class="t-info">Java Developer · eClerx</div></div>
+            </div>
+          </div>
+
+          <div class="t-card">
+            <div class="t-card-avatar" style="background:#B45309;">RK</div>
+            <div class="t-stars">★★★★★</div>
+            <p class="t-text">Spark IT's training is truly practical and industry-focused. The hands-on projects gave me the confidence to crack interviews and land my dream job. The placement team was always there to guide me at every step.</p>
+            <div class="t-foot">
+              <div><div class="t-name">Rahul Kulkarni</div><div class="t-info">Java Developer · TCS, Pune</div></div>
+            </div>
+          </div>
+
+          <div class="t-card">
+            <div class="t-card-avatar" style="background:#0E7490;">PD</div>
+            <div class="t-stars">★★★★★</div>
+            <p class="t-text">I came from a non-IT background with a commerce degree. Spark IT gave me the skills and confidence I needed. The faculty is extremely supportive and the curriculum is always up to date. Highly recommend to anyone switching to IT.</p>
+            <div class="t-foot">
+              <div><div class="t-name">Priya Desai</div><div class="t-info">Data Analyst · Persistent Systems</div></div>
+            </div>
+          </div>
+
+          <div class="t-card">
+            <div class="t-card-avatar" style="background:#9D174D;">AS</div>
+            <div class="t-stars">★★★★★</div>
+            <p class="t-text">Spark IT's Testing course is extremely practical. I received a job offer within 45 days of completing my course. The faculty is excellent and the mock interview sessions truly prepared me for real-world interviews.</p>
+            <div class="t-foot">
+              <div><div class="t-name">Amit Shinde</div><div class="t-info">QA Engineer · Synechron, Pune</div></div>
+            </div>
+          </div>
+
+          <div class="t-card">
+            <div class="t-card-avatar" style="background:#374151;">NK</div>
+            <div class="t-stars">★★★★★</div>
+            <p class="t-text">From a 2-year career gap to a top MNC — Spark IT made it possible. They gave me structured training, resume help, and followed up until I was placed. The institute truly cares about each student's success.</p>
+            <div class="t-foot">
+              <div><div class="t-name">Neha Kale</div><div class="t-info">.NET Developer · Capgemini</div></div>
+            </div>
+          </div>
+
+          <!-- === DUPLICATES for seamless loop === -->
+          <div class="t-card">
+            <div class="t-card-avatar" style="background:var(--orange);">AP</div>
+            <div class="t-stars">★★★★★</div>
+            <p class="t-text">I have done a Software Testing Course from SPARK institute. SPARK is one of the best institutes for training and placement with good Faculty and infrastructure. I got placement in Accenture as a software tester.</p>
+            <div class="t-foot">
+              <div><div class="t-name">Anita Pohane</div><div class="t-info">Software Tester · Accenture</div></div>
+            </div>
+          </div>
+          <div class="t-card">
+            <div class="t-card-avatar" style="background:var(--navy);">MP</div>
+            <div class="t-stars">★★★★★</div>
+            <p class="t-text">Thanks to the placement department of Spark for providing me this opportunity. The faculty &amp; management staff is very co-operative. I completed my iPhone Development training and got placed in Devman Technologies as an iOS developer.</p>
+            <div class="t-foot">
+              <div><div class="t-name">Mayuri Patil</div><div class="t-info">iOS Developer · Devman Technologies</div></div>
+            </div>
+          </div>
+          <div class="t-card">
+            <div class="t-card-avatar" style="background:#1D4ED8;">AP</div>
+            <div class="t-stars">★★★★★</div>
+            <p class="t-text">I completed a course in Android App Development from SPARK Institute and got placement in Cue Corp Technology. The Faculty and Management staff are very co-operative. Thankful to the Developer faculty for building my career.</p>
+            <div class="t-foot">
+              <div><div class="t-name">Ashish Padyal</div><div class="t-info">Android Developer · Cue Corp Technology</div></div>
+            </div>
+          </div>
+          <div class="t-card">
+            <div class="t-card-avatar" style="background:#7C3AED;">AT</div>
+            <div class="t-stars">★★★★★</div>
+            <p class="t-text">I am lucky to have my training at this institute. It was enjoyable with great discussions with faculty and peers. Overall this is an excellent institute to recommend to others. My heartfelt thanks to SPARK.I Recommended Everyone to do the course in SPARK IT.</p>
+            <div class="t-foot">
+              <div><div class="t-name">Atul Pawar</div><div class="t-info">Web Developer · Pawar Technologies</div></div>
+            </div>
+          </div>
+          <div class="t-card">
+            <div class="t-card-avatar" style="background:#059669;">AM</div>
+            <div class="t-stars">★★★★★</div>
+            <p class="t-text">I would like to thank SPARK for my placement. I came here for a transition from banking to IT. The tutorials were extremely helpful in clearing my written exam. Special thanks to the faculty for providing the best knowledge.</p>
+            <div class="t-foot">
+              <div><div class="t-name">Ameen</div><div class="t-info">Java Developer · eClerx</div></div>
+            </div>
+          </div>
+          <div class="t-card">
+            <div class="t-card-avatar" style="background:#B45309;">RK</div>
+            <div class="t-stars">★★★★★</div>
+            <p class="t-text">Spark IT's training is truly practical and industry-focused. The hands-on projects gave me the confidence to crack interviews and land my dream job. The placement team was always there to guide me at every step.</p>
+            <div class="t-foot">
+              <div><div class="t-name">Rahul Kulkarni</div><div class="t-info">Java Developer · TCS, Pune</div></div>
+            </div>
+          </div>
+          <div class="t-card">
+            <div class="t-card-avatar" style="background:#0E7490;">PD</div>
+            <div class="t-stars">★★★★★</div>
+            <p class="t-text">I came from a non-IT background with a commerce degree. Spark IT gave me the skills and confidence I needed. The faculty is extremely supportive and the curriculum is always up to date. Highly recommend to anyone switching to IT.</p>
+            <div class="t-foot">
+              <div><div class="t-name">Priya Desai</div><div class="t-info">Data Analyst · Persistent Systems</div></div>
+            </div>
+          </div>
+          <div class="t-card">
+            <div class="t-card-avatar" style="background:#9D174D;">AS</div>
+            <div class="t-stars">★★★★★</div>
+            <p class="t-text">Spark IT's Testing course is extremely practical. I received a job offer within 45 days of completing my course. The faculty is excellent and the mock interview sessions truly prepared me for real-world interviews.</p>
+            <div class="t-foot">
+              <div><div class="t-name">Amit Shinde</div><div class="t-info">QA Engineer · Synechron, Pune</div></div>
+            </div>
+          </div>
+          <div class="t-card">
+            <div class="t-card-avatar" style="background:#374151;">NK</div>
+            <div class="t-stars">★★★★★</div>
+            <p class="t-text">From a 2-year career gap to a top MNC — Spark IT made it possible. They gave me structured training, resume help, and followed up until I was placed. The institute truly cares about each student's success.</p>
+            <div class="t-foot">
+              <div><div class="t-name">Neha Kale</div><div class="t-info">.NET Developer · Capgemini</div></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- COURSES WITH PLACEMENT -->
+<div class="sec sec-navy" id="courses" style="background-color: var(--white);">
+  <div class="sec-inner">
+    <div class="sec-head">
+      <div class="sec-tag">Our Programs</div>
+      <div class="sec-title"><span class="underline" style="color: var(--navy-dark);">Courses With Proven Placement</span></div>
+      <p class="sec-sub" style="color: var(--text-gray);">Every course at Spark IT includes 100% placement assistance and lifetime job support.</p>
+    </div>
+    <div class="courses-grid">
+  <div class="c-card">
+    <div class="c-icon-wrap">🌐</div>
+    <div class="c-name">Web Development</div>
+  </div>
+
+  <div class="c-card">
+    <div class="c-icon-wrap">🐍</div>
+    <div class="c-name">Python & Machine Learning</div>
+  </div>
+
+  <div class="c-card">
+    <div class="c-icon-wrap">⚛️</div>
+    <div class="c-name">MERN Stack Development</div>
+  </div>
+
+  <div class="c-card">
+    <div class="c-icon-wrap">📊</div>
+    <div class="c-name">Data Analytics</div>
+  </div>
+
+  <div class="c-card">
+    <div class="c-icon-wrap">☕</div>
+    <div class="c-name">Java FullStack Development</div>
+  </div>
+
+  <div class="c-card">
+    <div class="c-icon-wrap">⚛️</div>
+    <div class="c-name">React & Node.js</div>
+  </div>
+
+  <div class="c-card">
+    <div class="c-icon-wrap">🗄️</div>
+    <div class="c-name">SQL & Data Analytics</div>
+  </div>
+
+  <div class="c-card">
+    <div class="c-icon-wrap">🧠</div>
+    <div class="c-name">Data Science</div>
+  </div>
+</div>
+  </div>
+</div>
+
+
+<!-- CTA -->
+<div class="sec sec-orange" id="enquire">
+  <div class="sec-inner">
+    <div class="cta-inner">
+      <h2>Your IT Career Starts at Spark IT</h2>
+      <p>Join our next batch and become part of Pune's most-placed IT training institute. Over 2,000+ success stories — yours is next.</p>
+      <div class="cta-btns">
+        <button class="btn-white" onclick="window.location.href='tel:+919876543210'">📞 Call: +91 9049986158</button>
+        <button class="btn-outline-white" onclick="window.location.href='https://spark3e.com'">Visit Our Website</button>
+      </div>
+      <p class="cta-note">872, Saikrupa, Opp. Sane Dairy, Bhandarkar Road, Pune - 411004, Maharashtra, India</p>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    
+    <a href="#" class="nav-logo">
+      <img src="./Images/SPARK LOGO.png" alt="Spark IT Logo" class="logo-img">
+    </a>
+
+    <div class="footer-links">
+      <a href="#">Placements</a>
+      <a href="#">Testimonials</a>
+      <a href="#">Contact</a>
+    </div>
+
+    <!-- SOCIAL ICONS -->
+    <div class="footer-social">
+      <a href="https://www.youtube.com/@SparkITTraining" target="_blank"><i class="fab fa-youtube"></i></a>
+      <a href="https://www.instagram.com/sparkpune?igsh=ZWVpM2ljNXBzNWJp" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.facebook.com/SPARK.IT.Training/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://www.linkedin.com/company/spark-it-training-institute/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+
+  </div>
+
+  <div class="footer-copy">
+    © 2025 Spark IT Training Institute, Pune. All Rights Reserved. | spark3e.com
+  </div>
+</footer>
+
+<script>
+  
+
+// ── STUDENT DATA ──
+const STUDENTS = [
+  {name:"Sudhir Naik", ini:"SN", color:"#1a3a5c", company:"Innover Technologies", tech:"Android", location:"Pune"},
+  {name:"Anand Kulkarni", ini:"AK", color:"#E8581A", company:"Winsoft Technologies", tech:"Java", location:"Pune"},
+  {name:"Tushar Imade", ini:"TI", color:"#1D4ED8", company:"Tricosys", tech:"Android", location:"Pune"},
+  {name:"Mehul Dubey", ini:"MD", color:"#7C3AED", company:"Thinkitive Solutions", tech:"Java", location:"Pune"},
+  {name:"Anita Pohane", ini:"AP", color:"#059669", company:"Accenture", tech:"Software Testers", location:"Pune"},
+  {name:"Trupti Mehtre", ini:"TM", color:"#B45309", company:"Data Design", tech:"iOS", location:"Pune"},
+  {name:"Anurag Newase", ini:"AN", color:"#0E7490", company:"Mitroz", tech:"Software Testers", location:"Pune"},
+  {name:"Sunny Jangam", ini:"SJ", color:"#9D174D", company:"Mitroz", tech:"Software Testers", location:"Pune"},
+  {name:"Ankur Shinde", ini:"AS", color:"#374151", company:"Digital Labs", tech:"Android", location:"Pune"},
+  {name:"Kaustubh Deo", ini:"KD", color:"#0F766E", company:"Cuecorp Technologies", tech:"Android", location:"Pune"},
+  {name:"Ashish Padyal", ini:"AP", color:"#15803D", company:"Cuecorp Technologies", tech:"Android", location:"Pune"},
+  {name:"Sakshi Kulkarni", ini:"SK", color:"#92400E", company:"Innover Technologies", tech:"Software Testers", location:"Pune"},
+  {name:"Yogesh naikwade", ini:"YN", color:"#1a3a5c", company:"Innover Technologies", tech:"Software Testers", location:"Pune"},
+  {name:"Rushikesh Chopade", ini:"RC", color:"#E8581A", company:"Shalaka Technologies", tech:"iOS developer", location:"Pune"},
+  {name:"Omkar Khaladkar", ini:"OK", color:"#1D4ED8", company:"Digital Labs", tech:"Android", location:"Pune"},
+  {name:"Geetanjali Dhore", ini:"GD", color:"#7C3AED", company:"Digital Labs", tech:"Android Developer", location:"Pune"},
+  {name:"Gourav Nage", ini:"GN", color:"#059669", company:"Exegesis", tech:"iOS developer", location:"Mumbai"},
+  {name:"Shital Ranmode", ini:"SR", color:"#B45309", company:"First Ray Consulting", tech:"Android Developer", location:"Pune"},
+  {name:"Akshay Ambhure", ini:"AA", color:"#0E7490", company:"Global Intelligence Software Limited", tech:"Android Developer", location:"Pune"},
+  {name:"Rafiya Quazi", ini:"RQ", color:"#9D174D", company:"Exegesis Technologies", tech:"Android Developer", location:"Pune"},
+  {name:"Ajay Wayal", ini:"AW", color:"#374151", company:"T-Systems", tech:"Android Developer", location:"Pune"},
+  {name:"Mayuri Patil", ini:"MP", color:"#0F766E", company:"Devman Technologies", tech:"iOS", location:"Pune"},
+  {name:"Rajdeep Suryawanshi", ini:"RS", color:"#15803D", company:"Devman Technologies", tech:"iOS", location:"Pune"},
+  {name:"Nikhil Soni", ini:"NS", color:"#92400E", company:"Mindtree", tech:"Android Developer", location:"Pune"},
+  {name:"Pritesh Behra", ini:"PB", color:"#1a3a5c", company:"Alceya Technologies", tech:"Android Developer", location:"Pune"},
+  {name:"Priya Chore", ini:"PC", color:"#E8581A", company:"Alceya Technologies", tech:"Android Developer", location:"Pune"},
+  {name:"Ashwini Deshmukh", ini:"AD", color:"#1D4ED8", company:"Alceya Technologies", tech:"Android Developer", location:"Pune"},
+  {name:"Amruta Kulkarni", ini:"AK", color:"#7C3AED", company:"Giant Leap Systems", tech:"Software Testers", location:"Pune"},
+  {name:"Vaibhav Sarode", ini:"VS", color:"#059669", company:"Mobisoftinfotech Pvt", tech:"Android Developer", location:"Pune"},
+  {name:"Ravi Mohabe", ini:"RM", color:"#B45309", company:"Tricosys", tech:"Android Developer", location:"Pune"},
+  {name:"Sonali harake", ini:"SH", color:"#0E7490", company:"Homzhub", tech:"Android Developer", location:"Pune"},
+  {name:"Pranav Amlekar", ini:"PA", color:"#9D174D", company:"Gibsons", tech:"Android Developer", location:"Pune"},
+  {name:"Nilesh Tarte", ini:"NT", color:"#374151", company:"Parthenon Technologies", tech:"Web Developer", location:"Pune"},
+  {name:"Satyajeet Mujgule", ini:"SM", color:"#0F766E", company:"Devman Technologies", tech:"Web Developer", location:"Pune"},
+  {name:"Vishal Tayade", ini:"VT", color:"#15803D", company:"PDB Solutions", tech:"Android Developer", location:"Pune"},
+  {name:"Pratil Kapse", ini:"PK", color:"#92400E", company:"Pentex Software", tech:"Android Developer", location:"Pune"},
+  {name:"Priyanka Mahamuni", ini:"PM", color:"#1a3a5c", company:"Devman Technologies", tech:"Software Testers", location:"Pune"},
+  {name:"Sanaya Shah", ini:"SS", color:"#E8581A", company:"Larsen & Turbo", tech:"Software Engineers", location:"Pune"},
+  {name:"Ameen", ini:"AM", color:"#1D4ED8", company:"ECLERX", tech:"Software Engineers", location:"Pune"},
+  {name:"Laxman Adhav", ini:"LA", color:"#7C3AED", company:"Devman Technologies", tech:"Software Testers", location:"Pune"},
+  {name:"Mounika Pulikkanti", ini:"MP", color:"#059669", company:"Cuecorp Technologies", tech:"Android Developer", location:"Pune"},
+  {name:"Apeksha Kale", ini:"AK", color:"#B45309", company:"Cuecorp Technologies", tech:"Web Developer", location:"Pune"},
+  {name:"Pankaj Chandrawanshi", ini:"PC", color:"#0E7490", company:"Paytm", tech:"Web Developer", location:"Banglore"},
+  {name:"Shivani Sonawane", ini:"SS", color:"#9D174D", company:"TCS", tech:"Software Engineer", location:"Chennai"},
+  {name:"Pranita Shinde", ini:"PS", color:"#374151", company:"Citi Bank", tech:"Software Engineers", location:"Pune"},
+  {name:"Vivek Mahajan", ini:"VM", color:"#0F766E", company:"Eeshana Solutions Inc", tech:"Android Developer", location:"Pune"},
+  {name:"Umakant Patil", ini:"UP", color:"#15803D", company:"R-Squer Logic Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Poonam Patil", ini:"PP", color:"#92400E", company:"Krwaler Information Systems Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Sagar Kulkarni", ini:"SK", color:"#1a3a5c", company:"Nihilent Pvt Ltd", tech:"Software Tester", location:"Pune"},
+  {name:"Sheetal Kurhade", ini:"SK", color:"#E8581A", company:"SunGuard Technologies Pvt Ltd", tech:"Network Engineer", location:"Pune"},
+  {name:"Harshal Ganvir", ini:"HG", color:"#1D4ED8", company:"Apostle info tech Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Dipti Pandilwar", ini:"DP", color:"#7C3AED", company:"Apostle info tech Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Hrishikesh  Walanjkar", ini:"HW", color:"#059669", company:"Apostle info tech Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Samadhan Patil", ini:"SP", color:"#B45309", company:"Probity Soft Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Kundan Jadhav", ini:"KJ", color:"#0E7490", company:"Quick Heal", tech:"Android Developer", location:"Pune"},
+  {name:"Swanand Mehata", ini:"SM", color:"#9D174D", company:"WNS Global Services", tech:"Android Developer", location:"Pune"},
+  {name:"Preetam Sankalp", ini:"PS", color:"#374151", company:"Innovative Design Solutions Pvt Ltd", tech:"Dot Net Developer", location:"Pune"},
+  {name:"Ram Bhosale", ini:"RB", color:"#0F766E", company:"Innovative Design Solutions Pvt Ltd", tech:"Dot Net Developer", location:"Pune"},
+  {name:"Parimiti Wase", ini:"PW", color:"#15803D", company:"Vegantaram Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Swati Patil", ini:"SP", color:"#92400E", company:"Vegantaram Pvt Ltd", tech:"Java Developer", location:"Pune"},
+  {name:"Amruta Mane", ini:"AM", color:"#1a3a5c", company:"Accenture", tech:"Android Developer", location:"Pune"},
+  {name:"Purva Kulkarni", ini:"PK", color:"#E8581A", company:"L & T Infotech", tech:"Android Developer", location:"Pune"},
+  {name:"Arpan Khandelwal", ini:"AK", color:"#1D4ED8", company:"Infosys Ltd", tech:"I phone Developer", location:"Pune"},
+  {name:"Sushant Khurud", ini:"SK", color:"#7C3AED", company:"CybageSoftware Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Prathamesh Deshpande", ini:"PD", color:"#059669", company:"TCS", tech:"I phone Developer", location:"Pune"},
+  {name:"Kavita Patharkar", ini:"KP", color:"#B45309", company:"Atos", tech:"I phone Developer", location:"Pune"},
+  {name:"Sunil Walke", ini:"SW", color:"#0E7490", company:"Harbinger Systems", tech:"Java Developer", location:"Pune"},
+  {name:"Chetan Dalal", ini:"CD", color:"#9D174D", company:"HSBC", tech:"I phone Developer", location:"Pune"},
+  {name:"Hitesh Suryawanshi", ini:"HS", color:"#374151", company:"Capgemini", tech:"Java Developer", location:"Pune"},
+  {name:"Pooja Kamble", ini:"PK", color:"#0F766E", company:"Persistant", tech:"Java Developer", location:"Pune"},
+  {name:"Padmasinha Patil", ini:"PP", color:"#15803D", company:"Bizspider", tech:"Android Developer", location:"Pune"},
+  {name:"Afif Nadaf", ini:"AN", color:"#92400E", company:"Fujitsu", tech:"Android Developer", location:"Pune"},
+  {name:"Nilanjan Das", ini:"ND", color:"#1a3a5c", company:"Mphasis", tech:"Java Developer", location:"Pune"},
+  {name:"Swati Raamteke", ini:"SR", color:"#E8581A", company:"Clarice", tech:"Java Developer", location:"Pune"},
+  {name:"Avadhut Lakule", ini:"AL", color:"#1D4ED8", company:"Globant India Pvt Ltd", tech:"Java Developer", location:"Pune"},
+  {name:"Pravin Maruda", ini:"PM", color:"#7C3AED", company:"Tavisca Solutions Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Viraj Kasar", ini:"VK", color:"#059669", company:"BNT Soft", tech:"Android Developer", location:"Pune"},
+  {name:"Rohit Mane", ini:"RM", color:"#B45309", company:"Auditime Information Systems Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Swapnil Khairnar", ini:"SK", color:"#0E7490", company:"Telenor India", tech:"Java Developer", location:"Pune"},
+  {name:"Vivekanand Kamble", ini:"VK", color:"#9D174D", company:"Devman Technologies", tech:"Android Developer", location:"Pune"},
+  {name:"Shirish Kanekar", ini:"SK", color:"#374151", company:"Krawler Information Systems", tech:"Java Developer", location:"Pune"},
+  {name:"Vinayak Jadhav", ini:"VJ", color:"#0F766E", company:"Vyom LabsPvt Ltd", tech:"I phone Developer", location:"Pune"},
+  {name:"Vijay mapare", ini:"VM", color:"#15803D", company:"SGHI-Tech", tech:"Android Developer", location:"Pune"},
+  {name:"Santosh Rupanwar", ini:"SR", color:"#92400E", company:"Sthapatya Consulting Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Varsha Khandavale", ini:"VK", color:"#1a3a5c", company:"Exceptionaire technologies Pvt Ltd", tech:"I phone Developer", location:"Pune"},
+  {name:"Gaurav Lonkar", ini:"GL", color:"#E8581A", company:"itech valley", tech:"Android Developer", location:"Pune"},
+  {name:"Sagar Bhonde", ini:"SB", color:"#1D4ED8", company:"JSG Electronics", tech:"Android Developer", location:"Pune"},
+  {name:"Sumeet Jaiswal", ini:"SJ", color:"#7C3AED", company:"Kochar Infotech Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Abhay More", ini:"AM", color:"#059669", company:"Sulzer india Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Ashutosh Srivastva", ini:"AS", color:"#B45309", company:"IBM", tech:"Java Developer", location:"Pune"},
+  {name:"Ebrahim Shaikh", ini:"ES", color:"#0E7490", company:"Vodafone", tech:"Java Developer", location:"Pune"},
+  {name:"Anuradha Joshi", ini:"AJ", color:"#9D174D", company:"L & T Infotech", tech:"Android Developer", location:"Pune"},
+  {name:"Rahul Ambekar", ini:"RA", color:"#374151", company:"Vishay Componant India pvt ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Alankar Bhatnagar", ini:"AB", color:"#0F766E", company:"HSBC", tech:"Android Developer", location:"Pune"},
+  {name:"Ajit Kulkarni", ini:"AK", color:"#15803D", company:"ADP", tech:"Android Developer", location:"Pune"},
+  {name:"Vaibhav Bonde", ini:"VB", color:"#92400E", company:"Appco Group india Group", tech:"I phone Developer", location:"Pune"},
+  {name:"Suruchi Karmekar", ini:"SK", color:"#1a3a5c", company:"SP Soft India Pvt Ltd", tech:"Software Tester", location:"Pune"},
+  {name:"Madhura Bhat", ini:"MB", color:"#E8581A", company:"KPIT", tech:"I phone Developer", location:"Pune"},
+  {name:"Ashvini Tora", ini:"AT", color:"#1D4ED8", company:"KPIT", tech:"Software Tester", location:"Pune"},
+  {name:"Dadesh Karande", ini:"DK", color:"#7C3AED", company:"HCL", tech:"Android Developer", location:"Pune"},
+  {name:"Abhishek Kulkarni", ini:"AK", color:"#059669", company:"Sandvik Asia Pvt Ltd", tech:"Java Developer", location:"Pune"},
+  {name:"Prakhar Pagare", ini:"PP", color:"#B45309", company:"L & T Infotech", tech:"I Phone Developer", location:"Pune"},
+  {name:"Sanjay Bhagwat", ini:"SB", color:"#0E7490", company:"ADP", tech:"Android Developer", location:"Pune"},
+  {name:"Vishal Kapoor", ini:"VK", color:"#9D174D", company:"CybageSoftware Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Ranjan Tiwary", ini:"RT", color:"#374151", company:"Vodafone", tech:"Java Developer", location:"Pune"},
+  {name:"Satyendra pandey", ini:"SP", color:"#0F766E", company:"Reliance Global - IT Service & Solutions", tech:"Java Developer", location:"Pune"},
+  {name:"Shruti Navghare", ini:"SN", color:"#15803D", company:"L & T Infotech", tech:"Android Developer", location:"Pune"},
+  {name:"Deepaksingh Bhukawal", ini:"DB", color:"#92400E", company:"IBM", tech:"Android Developer", location:"Pune"},
+  {name:"Rachana Kulkarni", ini:"RK", color:"#1a3a5c", company:"Accenture", tech:"Java Developer", location:"Pune"},
+  {name:"Vidhyadhar Jagdale", ini:"VJ", color:"#E8581A", company:"WNS Global Services", tech:"Java Developer", location:"Pune"},
+  {name:"Pravin Yadur", ini:"PY", color:"#1D4ED8", company:"Accenture", tech:"Android Developer", location:"Pune"},
+  {name:"Rasika Wagh", ini:"RW", color:"#7C3AED", company:"Mphasis", tech:"Java Developer", location:"Pune"},
+  {name:"Pradip Janrao", ini:"PJ", color:"#059669", company:"Lunatix", tech:"Java Developer", location:"Pune"},
+  {name:"Prashant Agrawal", ini:"PA", color:"#B45309", company:"Biz4solutions Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Nilesh Uttarvar", ini:"NU", color:"#0E7490", company:"SP Soft India Pvt Ltd", tech:"Software Tester", location:"Pune"},
+  {name:"Sanyam Shaha", ini:"SS", color:"#9D174D", company:"PubMatic", tech:"I phone Developer", location:"Pune"},
+  {name:"Rahul Killedar", ini:"RK", color:"#374151", company:"KPIT", tech:"Java Developer", location:"Pune"},
+  {name:"Pankaj Purohit", ini:"PP", color:"#0F766E", company:"Xpointer Pvt Ltd", tech:"Java Developer", location:"Pune"},
+  {name:"Bhagyashree kulkarni", ini:"BK", color:"#15803D", company:"Perisistent", tech:"Java/ Android Developer", location:"Pune"},
+  {name:"Bhagwan Borse", ini:"BB", color:"#92400E", company:"Mindquad Solutins Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Poonam Nagargoje", ini:"PN", color:"#1a3a5c", company:"microtech IT System Pvt Ltd", tech:"I phone Developer", location:"Pune"},
+  {name:"Jyoti Jadhav", ini:"JJ", color:"#E8581A", company:"One Vish Technologies Pvt Ltd", tech:"Java Developer", location:"Pune"},
+  {name:"Rahul Katkade", ini:"RK", color:"#1D4ED8", company:"SCMC Pvt Ltd", tech:"Java Developer", location:"Pune"},
+  {name:"Tanvi Choube", ini:"TC", color:"#7C3AED", company:"SVNIT Pvt Ltd", tech:"Software Tester", location:"Pune"},
+  {name:"Swapnil Karve", ini:"SK", color:"#059669", company:"Synechrone", tech:"Java/ Android Developer", location:"Pune"},
+  {name:"Sheetal Khurpe", ini:"SK", color:"#B45309", company:"Sungard Technologies Pvt Ltd", tech:"Software Tester", location:"Pune"},
+  {name:"Nikita Belokar", ini:"NB", color:"#0E7490", company:"Infosys", tech:"Android Developer", location:"Pune"},
+  {name:"Vinayak Shirwadkar", ini:"VS", color:"#9D174D", company:"WADDtech Solution Pvt Ltd", tech:"Java Developer", location:"Pune"},
+  {name:"Pratik Adkar", ini:"PA", color:"#374151", company:"Wipro Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Pritam Shende", ini:"PS", color:"#0F766E", company:"Innodesire Pvt Ltd", tech:"Java/ Android Developer", location:"Pune"},
+  {name:"Manoj Shinkar", ini:"MS", color:"#15803D", company:"SP Soft India Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Bhagyashree khirnar", ini:"BK", color:"#92400E", company:"Nitor infotech Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Sufiyan Tamboli", ini:"ST", color:"#1a3a5c", company:"Cognizant", tech:"Iphone Developer", location:"Pune"},
+  {name:"Nilesh patil", ini:"NP", color:"#E8581A", company:"SCMC Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Vijay Waghmare", ini:"VW", color:"#1D4ED8", company:"Intiution Lab", tech:"Android Developer", location:"Pune"},
+  {name:"Suchita Pardeshi", ini:"SP", color:"#7C3AED", company:"SP Soft India Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Devyani Madiwale", ini:"DM", color:"#059669", company:"Cognizant", tech:"Software Tester", location:"Pune"},
+  {name:"Milind Thorat", ini:"MT", color:"#B45309", company:"Allstate Solution Pvt Ltd", tech:"Java/ Android Developer", location:"Pune"},
+  {name:"Gaurav Patil", ini:"GP", color:"#0E7490", company:"Spring Computing Services Pvt Ltd", tech:"Java/ Android Developer", location:"Pune"},
+  {name:"Rakesh Patil", ini:"RP", color:"#9D174D", company:"Sthapatya IT Solutions", tech:"Java/ Android Developer", location:"Pune"},
+  {name:"Namrata Bhagwat", ini:"NB", color:"#374151", company:"TBSSL Pvt ltd", tech:"Java Developer", location:"Pune"},
+  {name:"Komal Kulkarni", ini:"KK", color:"#0F766E", company:"Spring Computing Services Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Gaurav Manani", ini:"GM", color:"#15803D", company:"Accel Tree Software Pvt Ltd", tech:"Iphone Developer", location:"Pune"},
+  {name:"Yashoda  Khadke", ini:"YK", color:"#92400E", company:"Devman Technology Pvt ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Avinash Singh", ini:"AS", color:"#1a3a5c", company:"ladder Technologies Pvt ltd", tech:"Iphone Developer", location:"Pune"},
+  {name:"Dinesh Ubale", ini:"DU", color:"#E8581A", company:"Truetech Web Pvt Ltd", tech:"Java/ Android Developer", location:"Pune"},
+  {name:"Ganesh Potawale", ini:"GP", color:"#1D4ED8", company:"Devman Technology Pvt ltd", tech:"Software Tester", location:"Pune"},
+  {name:"Rashmi Tallam", ini:"RT", color:"#7C3AED", company:"Vodafone", tech:"Android Developer", location:"Pune"},
+  {name:"Bhagyashree Birajdar", ini:"BB", color:"#059669", company:"SCMC Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Komal Manjare", ini:"KM", color:"#B45309", company:"Apostle info tech Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Avinash Upadhye", ini:"AU", color:"#0E7490", company:"Devman Technology Pvt ltd", tech:"Software Tester", location:"Pune"},
+  {name:"Saurabh Borade", ini:"SB", color:"#9D174D", company:"SCMC Pvt Ltd", tech:"Iphone Developer", location:"Pune"},
+  {name:"Bhagyashri Salgire", ini:"BS", color:"#374151", company:"Realizer Technologies", tech:"Android Developer", location:"Pune"},
+  {name:"Priyanka Butte", ini:"PB", color:"#0F766E", company:"SCMC Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Farhan Bonde", ini:"FB", color:"#15803D", company:"Realizer Technologies", tech:"Android Developer", location:"Pune"},
+  {name:"Siddharth Saraf", ini:"SS", color:"#92400E", company:"Tech Mahindra", tech:"Java Developer", location:"Pune"},
+  {name:"Sagar Waghchoure", ini:"SW", color:"#1a3a5c", company:"Pixcel 6", tech:"Android Developer", location:"Pune"},
+  {name:"Akash Yadav", ini:"AY", color:"#E8581A", company:"KPIT", tech:"Android Developer", location:"Pune"},
+  {name:"Yogesh Ghugal", ini:"YG", color:"#1D4ED8", company:"Wipro Ltd", tech:"Java/ Android Developer", location:"Pune"},
+  {name:"Trupti Kumbhar", ini:"TK", color:"#7C3AED", company:"L & T Infotech", tech:"Android Developer", location:"Pune"},
+  {name:"Shaikh Jahir", ini:"SJ", color:"#059669", company:"Mobinto", tech:"Iphone Developer", location:"Pune"},
+  {name:"Raisa Tamboli", ini:"RT", color:"#B45309", company:"Congizant", tech:"Iphone Developer", location:"Pune"},
+  {name:"Tushar Chavan", ini:"TC", color:"#0E7490", company:"SP Soft India Pvt Ltd", tech:"Software Tester", location:"Pune"},
+  {name:"Mahesh Thorat", ini:"MT", color:"#9D174D", company:"ECLERX Services Ltd", tech:"Software Tester", location:"Pune"},
+  {name:"Ramdas Polekar", ini:"RP", color:"#374151", company:"Nyati", tech:"Software Tester", location:"Pune"},
+  {name:"Rahul Raina", ini:"RR", color:"#0F766E", company:"Infosys Ltd", tech:"Iphone Developer", location:"Pune"},
+  {name:"Dhananajay Doiphode", ini:"DD", color:"#15803D", company:"Quik Soft Pvt Ltd", tech:"Software Tester", location:"Pune"},
+  {name:"Ganesh Khandagale", ini:"GK", color:"#92400E", company:"Nyati", tech:"Android Developer", location:"Pune"},
+  {name:"Satish Thite", ini:"ST", color:"#1a3a5c", company:"Nyati", tech:"Android Developer", location:"Pune"},
+  {name:"Neha Jaju", ini:"NJ", color:"#E8581A", company:"Xento Systems Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Lavlesh Bhandari", ini:"LB", color:"#1D4ED8", company:"Zisystec Pvt Ltd", tech:"Software Tester", location:"Pune"},
+  {name:"Sonali Wararkar", ini:"SW", color:"#7C3AED", company:"Quantum Infotrainers And Consultant Pvt Ltd", tech:"Software Tester", location:"Pune"},
+  {name:"Milind Kudale", ini:"MK", color:"#059669", company:"Falco-E- Motors", tech:"Iphone Developer", location:"Pune"},
+  {name:"Vishal Mehta", ini:"VM", color:"#B45309", company:"Falco-E- Motors", tech:"Iphone Developer", location:"Pune"},
+  {name:"Rohini Nalawade", ini:"RN", color:"#0E7490", company:"Falco-E- Motors", tech:"Iphone Developer", location:"Pune"},
+  {name:"Shubham Tripathi", ini:"ST", color:"#9D174D", company:"Talent Serv Consulting Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Parimal Ramteke", ini:"PR", color:"#374151", company:"Talent Serv Consulting Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Mohit Chordiya", ini:"MC", color:"#0F766E", company:"Talent Serv Consulting Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Anil Swami", ini:"AS", color:"#15803D", company:"Abell Electro Soft Technologies Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Ganesh Sonar", ini:"GS", color:"#92400E", company:"Leo Technosoft", tech:"Android Developer", location:"Pune"},
+  {name:"Harish Hiray", ini:"HH", color:"#1a3a5c", company:"Sveltoz", tech:"Android Developer", location:"Pune"},
+  {name:"Priyanka Inamdar", ini:"PI", color:"#E8581A", company:"NXG Labs", tech:"Android Developer", location:"Pune"},
+  {name:"Chandrakant Shinde", ini:"CS", color:"#1D4ED8", company:"SCMC Pvt Ltd", tech:"Iphone Developer", location:"Pune"},
+  {name:"Govind Suryawanshi", ini:"GS", color:"#7C3AED", company:"Dropout Consulting Pvt Ltd", tech:"Iphone Developer", location:"Pune"},
+  {name:"Tushar Gaikwad", ini:"TG", color:"#059669", company:"Extrapreneurs India Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Kishor Gunjal", ini:"KG", color:"#B45309", company:"Realizer Technologies", tech:"Android Developer", location:"Pune"},
+  {name:"Sweta Jalagi", ini:"SJ", color:"#0E7490", company:"Harshad Software Pvt Ltd", tech:"Iphone Developer", location:"Pune"},
+  {name:"Pankaj Patil", ini:"PP", color:"#9D174D", company:"Eeshana Solutions Inc", tech:"Android Developer", location:"Pune"},
+  {name:"Sachin singh Dhingra", ini:"SS", color:"#374151", company:"Ntech Soft Solutions", tech:"Android Developer", location:"Pune"},
+  {name:"Sonali Sawant", ini:"SS", color:"#0F766E", company:"Digiperfect Solutions Pvt Ltd", tech:"Software Tester", location:"Pune"},
+  {name:"Vaibhav Patil", ini:"VP", color:"#15803D", company:"Harshad Software Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Ravi Hundekari", ini:"RH", color:"#92400E", company:"Webtech Developers Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Bharat Kardile", ini:"BK", color:"#1a3a5c", company:"Credigol Solutions", tech:"Android Developer", location:"Pune"},
+  {name:"Shahrukh Patel", ini:"SP", color:"#E8581A", company:"Credigol Solutions", tech:"Android Developer", location:"Pune"},
+  {name:"Pooja Purkar", ini:"PP", color:"#1D4ED8", company:"Vegantaram Technologies Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Jay Singh Sisodiya", ini:"JS", color:"#7C3AED", company:"Panacea Infotech Pvt Ltd", tech:"Iphone Developer", location:"Pune"},
+  {name:"Manoj Singh Khushwala", ini:"MS", color:"#059669", company:"Optra Systems Pvt Ltd", tech:"Iphone Developer", location:"Pune"},
+  {name:"Kavita Hase", ini:"KH", color:"#B45309", company:"Falco-E- Motors", tech:"Iphone Developer", location:"Pune"},
+  {name:"Prashant Shelar", ini:"PS", color:"#0E7490", company:"GlobeNT", tech:"Android Developer", location:"Pune"},
+  {name:"Aniket Patil", ini:"AP", color:"#9D174D", company:"Gauranga Softtech", tech:"Android Developer", location:"Pune"},
+  {name:"Shekhar Kude", ini:"SK", color:"#374151", company:"Falco-E- Motors", tech:"Iphone Developer", location:"Pune"},
+  {name:"Rajashri Lanjewar", ini:"RL", color:"#0F766E", company:"Shruti Shravan Softtech Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Sheetal Belure", ini:"SB", color:"#15803D", company:"Vayuva Technologies", tech:"Iphone Developer", location:"Pune"},
+  {name:"Umkant Patil", ini:"UP", color:"#92400E", company:"R-Squer Logic Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Hrishikesh Walanjkar", ini:"HW", color:"#1a3a5c", company:"Apostle info tech Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Nutan Barge", ini:"NB", color:"#E8581A", company:"Housing Ltd", tech:"Iphone Developer", location:"Pune"},
+  {name:"Mahesh Bhujabal", ini:"MB", color:"#1D4ED8", company:"Axis Bank", tech:"None", location:"Pune"},
+  {name:"Pranav Dadlani", ini:"PD", color:"#7C3AED", company:"Visa Software engineer", tech:"None", location:"Pune"},
+  {name:"Samadhan P.", ini:"SP", color:"#059669", company:"Synechrone", tech:"None", location:"Pune"},
+  {name:"Minal Bodke", ini:"MB", color:"#B45309", company:"HCL Technologies", tech:"None", location:"Pune"},
+  {name:"Saket Adhav", ini:"SA", color:"#0E7490", company:"XpanXion", tech:"None", location:"Pune"},
+  {name:"Shweta Somvanshi", ini:"SS", color:"#9D174D", company:"None", tech:"None", location:"Pune"},
+  {name:"Nikhil Agarwal", ini:"NA", color:"#374151", company:"Xento systems", tech:"None", location:"Pune"},
+  {name:"Shashank Darwade", ini:"SD", color:"#0F766E", company:"Amdocs", tech:"None", location:"Pune"},
+  {name:"Kiran Sawai", ini:"KS", color:"#15803D", company:"BNY Melon", tech:"None", location:"Pune"},
+  {name:"Lalit Pawar", ini:"LP", color:"#92400E", company:"Atulsia Technologies", tech:"None", location:"Pune"},
+  {name:"Rameshwar Alure", ini:"RA", color:"#1a3a5c", company:"Morgan Franklin", tech:"None", location:"Pune"},
+  {name:"Omkar Hatwalne", ini:"OH", color:"#E8581A", company:"RetailMe Not", tech:"None", location:"Pune"},
+  {name:"Ravindra Pawar", ini:"RP", color:"#1D4ED8", company:"Capgemini", tech:"None", location:"Pune"},
+  {name:"Pankaj Purohit", ini:"PP", color:"#7C3AED", company:"Boston Byte", tech:"None", location:"Pune"},
+  {name:"Dinesh Wadtake", ini:"DW", color:"#059669", company:"Infosys", tech:"None", location:"Pune"},
+  {name:"Meghraj Shirdwade", ini:"MS", color:"#B45309", company:"Neosoft Technologies", tech:"None", location:"Pune"},
+  {name:"Supriya Bavan", ini:"SB", color:"#0E7490", company:"TCS", tech:"None", location:"Pune"},
+  {name:"Ashvini Ghorpade", ini:"AG", color:"#9D174D", company:"Fujitsu", tech:"None", location:"Pune"},
+  {name:"Prashant Khode", ini:"PK", color:"#374151", company:"Cassiopea solutions pvt Ltd", tech:"None", location:"Pune"},
+  {name:"Darshan Patil", ini:"DP", color:"#0F766E", company:"K riae systems", tech:"None", location:"Pune"},
+  {name:"Ashish kandave", ini:"AK", color:"#15803D", company:"GS Lab", tech:"None", location:"Pune"},
+  {name:"Sonali Deshmukh", ini:"SD", color:"#92400E", company:"Infosys", tech:"None", location:"Pune"},
+  {name:"Akash Chakar", ini:"AC", color:"#1a3a5c", company:"Tech Mahindra", tech:"None", location:"Pune"},
+  {name:"Rahul Injamuri", ini:"RI", color:"#E8581A", company:"Boston Byte", tech:"None", location:"Pune"},
+  {name:"Sachin Keche", ini:"SK", color:"#1D4ED8", company:"Clover Infotech", tech:"None", location:"Pune"},
+  {name:"Amit waghaskar", ini:"AW", color:"#7C3AED", company:"Teito Pvt Ltd", tech:"None", location:"Pune"},
+  {name:"Harish Rukumpure", ini:"HR", color:"#059669", company:"Tech Mahindra", tech:"None", location:"Pune"},
+  {name:"Vishal Mehta", ini:"VM", color:"#B45309", company:"Equest solutions", tech:"None", location:"Pune"},
+  {name:"Amit Bansode", ini:"AB", color:"#0E7490", company:"HurixDigital", tech:"None", location:"Pune"},
+  {name:"Tushar Barke", ini:"TB", color:"#9D174D", company:"Accenture", tech:"None", location:"Pune"},
+  {name:"Jitesh Malwande", ini:"JM", color:"#374151", company:"Leo Technosoft", tech:"None", location:"Pune"},
+  {name:"Nupur Jakhadi", ini:"NJ", color:"#0F766E", company:"Deloitte", tech:"None", location:"Pune"},
+  {name:"Rushikesh Vadnere", ini:"RV", color:"#15803D", company:"Xorient corporation", tech:"None", location:"Pune"},
+  {name:"ankit Parekh", ini:"AP", color:"#92400E", company:"eZee Technosys Pvt Ltd", tech:"None", location:"Pune"},
+  {name:"Rajesh Desale", ini:"RD", color:"#1a3a5c", company:"Synechrone", tech:"None", location:"Pune"},
+  {name:"Prakash shelar", ini:"PS", color:"#E8581A", company:"VASP Sokutions LLP", tech:"None", location:"Pune"},
+  {name:"Durgesh Pawar", ini:"DP", color:"#1D4ED8", company:"Boston Byte", tech:"None", location:"Pune"},
+  {name:"Milind Narethe", ini:"MN", color:"#7C3AED", company:"Xlix Infotech", tech:"None", location:"Pune"},
+  {name:"Sangmesh Mallad", ini:"SM", color:"#059669", company:"master Blessing Technolgoies", tech:"None", location:"Pune"},
+  {name:"Amrut Gaikwad", ini:"AG", color:"#B45309", company:"Avion Technology Inc", tech:"None", location:"Pune"},
+  {name:"Vaishali Hole", ini:"VH", color:"#0E7490", company:"innovapoint Infotech", tech:"None", location:"Pune"},
+  {name:"Sachin dethe", ini:"SD", color:"#9D174D", company:"Race23Cloud Technologies", tech:"None", location:"Pune"},
+  {name:"Vidyadhar Mote", ini:"VM", color:"#374151", company:"Expert Business solutions", tech:"None", location:"Pune"},
+  {name:"Nitesh Khandare", ini:"NK", color:"#0F766E", company:"TCS", tech:"None", location:"Pune"},
+  {name:"shashikant Akolkar", ini:"SA", color:"#15803D", company:"Markets&Markets Reaserch", tech:"None", location:"Pune"},
+  {name:"Sagar Mahamuni", ini:"SM", color:"#92400E", company:"Delta embded Solutions Pvt Ltd", tech:"None", location:"Pune"},
+  {name:"Mayur Bherade", ini:"MB", color:"#1a3a5c", company:"Itch Vally", tech:"None", location:"Pune"},
+  {name:"Niraj Phutane", ini:"NP", color:"#E8581A", company:"Whiteheadge technologies", tech:"None", location:"Pune"},
+  {name:"Sagar Deshmukh", ini:"SD", color:"#1D4ED8", company:"Capgemini", tech:"None", location:"Pune"},
+  {name:"Abhishek Gautam", ini:"AG", color:"#7C3AED", company:"Suluxsan Industries LLP", tech:"None", location:"Pune"},
+  {name:"Lalita Mahajan", ini:"LM", color:"#059669", company:"Techshed Technologies Pvt Ltd", tech:"None", location:"Pune"},
+  {name:"Tanaji Kumadale", ini:"TK", color:"#B45309", company:"Uniliver", tech:"None", location:"Pune"},
+  {name:"Vishal Mandale", ini:"VM", color:"#0E7490", company:"Sandesh Solutions Pvt Ltd", tech:"None", location:"Pune"},
+  {name:"sandesh Uagale", ini:"SU", color:"#9D174D", company:"Appic Pvt ltd", tech:"None", location:"Pune"},
+  {name:"shrey Gupta", ini:"SG", color:"#374151", company:"Infosys Pvt Ltd", tech:"None", location:"Pune"},
+  {name:"Chandrakant Walke", ini:"CW", color:"#0F766E", company:"Ascra Technologies", tech:"None", location:"Pune"},
+  {name:"Swapnil Bhikule", ini:"SB", color:"#15803D", company:"Wipro", tech:"None", location:"Pune"},
+  {name:"Nehal Janngawali", ini:"NJ", color:"#92400E", company:"Prime softtech solutions Pvt ltd", tech:"None", location:"Pune"},
+  {name:"Sarita Surnar", ini:"SS", color:"#1a3a5c", company:"Sensotech", tech:"None", location:"Pune"},
+  {name:"Kedar Kokil", ini:"KK", color:"#E8581A", company:"Siemens Pvt ltd", tech:"None", location:"Pune"},
+  {name:"Lailesh Bhosale", ini:"LB", color:"#1D4ED8", company:"Skybond infotech", tech:"None", location:"Pune"},
+  {name:"akshay Nimnbore", ini:"AN", color:"#7C3AED", company:"Accenture", tech:"None", location:"Pune"},
+  {name:"Swapnil Bhaskar", ini:"SB", color:"#059669", company:"ID technologies", tech:"None", location:"Pune"},
+  {name:"Bilal Ujede", ini:"BU", color:"#B45309", company:"Bilsam Technologies Ovt Ltd", tech:"None", location:"Pune"},
+  {name:"Nakul Tupewar", ini:"NT", color:"#0E7490", company:"Synechron", tech:"None", location:"Pune"},
+  {name:"Rahul Kanthale", ini:"RK", color:"#9D174D", company:"Wiseguy research consultants Pvt ltd", tech:"None", location:"Pune"},
+  {name:"Rohit Khindkar", ini:"RK", color:"#374151", company:"Masaheb Infotech Pvt Ltd", tech:"None", location:"Pune"},
+  {name:"Santosh Nhavkar", ini:"SN", color:"#0F766E", company:"Amura Marketing Technologies Pvt Ltd", tech:"None", location:"Pune"},
+  {name:"Rahul Bhusare", ini:"RB", color:"#15803D", company:"Aventior Pvt ltd", tech:"None", location:"Pune"},
+  {name:"Mithilesh Ghogale", ini:"MG", color:"#92400E", company:"Tech Mahindra", tech:"None", location:"Pune"},
+  {name:"Deepak Tanmbe", ini:"DT", color:"#1a3a5c", company:"Lexicon networks india pvt ltd", tech:"None", location:"Pune"},
+  {name:"Saurabh Kumar", ini:"SK", color:"#E8581A", company:"OrangeMantra", tech:"None", location:"Pune"},
+  {name:"Anuj dhongade", ini:"AD", color:"#1D4ED8", company:"Cisco Pune", tech:"None", location:"Pune"},
+  {name:"Rupesh Talele", ini:"RT", color:"#7C3AED", company:"43Appmart Technologies PVt Ltd", tech:"None", location:"Pune"},
+  {name:"Aniruddha Ghongade", ini:"AG", color:"#059669", company:"43Appmart Technologies PVt Ltd", tech:"None", location:"Pune"},
+  {name:"Nilesh Waghamare", ini:"NW", color:"#B45309", company:"Tech Mahindra", tech:"None", location:"Pune"},
+  {name:"Rohan Pisal", ini:"RP", color:"#0E7490", company:"Techspwan Solutions pvt ltd", tech:"None", location:"Pune"},
+  {name:"Priyanka Patil", ini:"PP", color:"#9D174D", company:"People scope company", tech:"None", location:"Pune"},
+  {name:"Trushant Bhangare", ini:"TB", color:"#374151", company:"Mplussoft", tech:"None", location:"Pune"},
+  {name:"Akhilesh Deshmukh", ini:"AD", color:"#0F766E", company:"Si Cyber", tech:"None", location:"Pune"},
+  {name:"Amit zarkar", ini:"AZ", color:"#15803D", company:"SCMC PVt Ltd", tech:"None", location:"Pune"},
+  {name:"Swapnesh Agrawal", ini:"SA", color:"#92400E", company:"Tudip Technologies", tech:"None", location:"Pune"},
+  {name:"Amol Thakre", ini:"AT", color:"#1a3a5c", company:"VASP Solutions LLp", tech:"None", location:"Pune"},
+  {name:"Swapnali Khatile", ini:"SK", color:"#E8581A", company:"Capgemini", tech:"None", location:"Pune"},
+  {name:"Kumar Saksham", ini:"KS", color:"#1D4ED8", company:"KPIT Technologies Pvt Ltd", tech:"None", location:"Pune"},
+  {name:"Manali Waikar", ini:"MW", color:"#7C3AED", company:"Wipro", tech:"None", location:"Pune"},
+  {name:"Swapnil Mule", ini:"SM", color:"#059669", company:"Accenture", tech:"None", location:"Pune"},
+  {name:"Harsh Rukumpure", ini:"HR", color:"#B45309", company:"Tech Mahindra", tech:"None", location:"Pune"},
+  {name:"Vishal Mali", ini:"VM", color:"#0E7490", company:"Figmd", tech:"None", location:"Pune"},
+  {name:"Nilsh Lohar", ini:"NL", color:"#9D174D", company:"Arhenza Technologies Pvt Ltd", tech:"None", location:"Pune"},
+  {name:"Padnabh Shewale", ini:"PS", color:"#374151", company:"Creative Gurukul Inc", tech:"None", location:"Pune"},
+  {name:"Yashna Taneja", ini:"YT", color:"#0F766E", company:"Cyber Managers software Services", tech:"None", location:"Pune"},
+  {name:"Mahesh Kalmani", ini:"MK", color:"#15803D", company:"Tech Mahindra", tech:"None", location:"Pune"},
+  {name:"Swapnil Kurve", ini:"SK", color:"#92400E", company:"Synechrone", tech:"None", location:"Pune"},
+  {name:"Vivek Mali", ini:"VM", color:"#1a3a5c", company:"Moabtica Solutions Pvt Ltd", tech:"None", location:"Pune"},
+  {name:"Togesh Gaikwad", ini:"TG", color:"#E8581A", company:"TCL", tech:"None", location:"Pune"},
+  {name:"Sanika Navale", ini:"SN", color:"#1D4ED8", company:"cognizant", tech:"None", location:"Pune"},
+  {name:"Prerana Gangawane", ini:"PG", color:"#7C3AED", company:"Wipro", tech:"None", location:"Pune"},
+  {name:"Mayur Sawant", ini:"MS", color:"#059669", company:"Spsoft Pvt Ltd", tech:"None", location:"Pune"},
+  {name:"Hrushikesh Navale", ini:"HN", color:"#B45309", company:"Cybage", tech:"None", location:"Pune"},
+  {name:"Abhishek Parab", ini:"AP", color:"#0E7490", company:"Quality Kiosk Technology Pvt Ltd", tech:"None", location:"Pune"},
+  {name:"Akshay Ghorpade", ini:"AG", color:"#9D174D", company:"IV Ltd", tech:"None", location:"Pune"},
+  {name:"Yogesh Gondhali", ini:"YG", color:"#374151", company:"yugnesys", tech:"None", location:"Pune"},
+  {name:"Anjali Girnar", ini:"AG", color:"#0F766E", company:"cognizant", tech:"None", location:"Pune"},
+  {name:"Vasundhara Upadhay", ini:"VU", color:"#15803D", company:"tech Mahindra", tech:"None", location:"Pune"},
+  {name:"Ashutosh Dhoii", ini:"AD", color:"#92400E", company:"tech Mahindra", tech:"None", location:"Pune"},
+  {name:"sampada Joshi", ini:"SJ", color:"#1a3a5c", company:"Ubisoft", tech:"None", location:"Pune"},
+  {name:"Amit Vaidya", ini:"AV", color:"#E8581A", company:"Intelent Global", tech:"QA", location:"Pune"},
+  {name:"Pooja pawar", ini:"PP", color:"#1D4ED8", company:"CDK Global", tech:"None", location:"Pune"},
+  {name:"Sandesh gujar", ini:"SG", color:"#7C3AED", company:"Acclivis Technologies and Solutions", tech:"None", location:"Pune"},
+  {name:"asawari P", ini:"AP", color:"#059669", company:"Afflaim Technologies Pvt Ltd", tech:"None", location:"Pune"},
+  {name:"Vaibhav Jathvadekar", ini:"VJ", color:"#B45309", company:"Cognizant", tech:"None", location:"Pune"},
+  {name:"Bnhagyashree Tamboli", ini:"BT", color:"#0E7490", company:"Capgemini", tech:"None", location:"Pune"},
+  {name:"Imran Mohammad", ini:"IM", color:"#9D174D", company:"Novetrics Solution", tech:"None", location:"Pune"},
+  {name:"Balaji Mane", ini:"BM", color:"#374151", company:"Credit Suisse", tech:"None", location:"Pune"},
+  {name:"Swapnil Kadam", ini:"SK", color:"#0F766E", company:"Si Cyber", tech:"None", location:"Pune"},
+  {name:"Ganesh Gonge", ini:"GG", color:"#15803D", company:"Capgemini", tech:"None", location:"Pune"},
+  {name:"Yogesh Mane", ini:"YM", color:"#92400E", company:"Western digital", tech:"None", location:"Pune"},
+  {name:"Sayyad Jabbar", ini:"SJ", color:"#1a3a5c", company:"Chat360", tech:"None", location:"Pune"},
+  {name:"Vijay shinde", ini:"VS", color:"#E8581A", company:"Agreeta Solutions Pvt. ltd", tech:"None", location:"Pune"},
+  {name:"Abhishek Nagpure", ini:"AN", color:"#1D4ED8", company:"Mobisoft Infotech", tech:"None", location:"Pune"},
+  {name:"Aniket Shinde", ini:"AS", color:"#7C3AED", company:"Iobot Technologies", tech:"None", location:"Pune"},
+  {name:"Pushkraj Beedkar", ini:"PB", color:"#059669", company:"WNS global", tech:"None", location:"Pune"},
+  {name:"Nitin Kadam", ini:"NK", color:"#B45309", company:"Capgemini", tech:"None", location:"Pune"},
+  {name:"Snehal Gaikwad", ini:"SG", color:"#0E7490", company:"Leap & Scale Growth Power Pvt ltd", tech:"None", location:"Pune"},
+  {name:"atul Bhalekar", ini:"AB", color:"#9D174D", company:"TCS", tech:"None", location:"Pune"},
+  {name:"Mansingh patil", ini:"MP", color:"#374151", company:"Wipro", tech:"None", location:"Pune"},
+  {name:"Bhupendra singh Solanki", ini:"BS", color:"#0F766E", company:"KOLs and Peers Analytics", tech:"None", location:"Pune"},
+  {name:"Deepika Wadgane", ini:"DW", color:"#15803D", company:"JP Morgan", tech:"None", location:"Pune"},
+  {name:"Rushikesh Mane", ini:"RM", color:"#92400E", company:"BBD", tech:"None", location:"Pune"},
+  {name:"Sayali Shirude", ini:"SS", color:"#1a3a5c", company:"Accenture", tech:"None", location:"Pune"},
+  {name:"Sumeet Halsurkar", ini:"SH", color:"#E8581A", company:"Amdocs", tech:"None", location:"Pune"},
+  {name:"Ashish Batwal", ini:"AB", color:"#1D4ED8", company:"Amazon", tech:"None", location:"Pune"},
+  {name:"Shravani Patil", ini:"SP", color:"#7C3AED", company:"Infosys", tech:"None", location:"Pune"},
+  {name:"Prasanna Jangam", ini:"PJ", color:"#059669", company:"Juno Software Technology", tech:"None", location:"Pune"},
+  {name:"Maitreyee Shikla", ini:"MS", color:"#B45309", company:"dassault systems", tech:"None", location:"Pune"},
+  {name:"Asila Khan", ini:"AK", color:"#0E7490", company:"Aeriesys Tech", tech:"None", location:"Pune"},
+  {name:"Harshada Londhal", ini:"HL", color:"#9D174D", company:"Capgemini", tech:"None", location:"Pune"},
+  {name:"Chaitanya Khandale", ini:"CK", color:"#374151", company:"Omnibridge  Technology", tech:"None", location:"Pune"},
+  {name:"Akshay Newaskar", ini:"AN", color:"#0F766E", company:"Cognizant", tech:"None", location:"Pune"},
+  {name:"Pratiksha Kale", ini:"PK", color:"#15803D", company:"TCS", tech:"None", location:"Pune"},
+  {name:"Vaishnavi Shirke", ini:"VS", color:"#92400E", company:"Falco Emotors", tech:"None", location:"Pune"},
+  {name:"Satyam Yadav", ini:"SY", color:"#1a3a5c", company:"Capgemini", tech:"None", location:"Pune"},
+  {name:"Tejas Nimkar", ini:"TN", color:"#E8581A", company:"Airmade Solutions Pvt Ltd", tech:"None", location:"Pune"},
+  {name:"Alfiya Sayyad", ini:"AS", color:"#1D4ED8", company:"Airmade Solutions Pvt Ltd", tech:"None", location:"Pune"},
+  {name:"Shivani Nagarkar", ini:"SN", color:"#7C3AED", company:"Albos Technologies", tech:"None", location:"Pune"},
+  {name:"Neelam Rasal", ini:"NR", color:"#059669", company:"NeoSoft", tech:"None", location:"Pune"},
+  {name:"Komal Shinde", ini:"KS", color:"#B45309", company:"BlueBricks Technolgies Pvt Ltd", tech:"None", location:"Pune"},
+  {name:"Saurabh Kshirsagar", ini:"SK", color:"#0E7490", company:"Elite software Pvt Ltd", tech:"None", location:"Pune"},
+  {name:"Nikita Ghodake", ini:"NG", color:"#9D174D", company:"IVAVSYS technologies Pvt Ltd", tech:"None", location:"Pune"},
+  {name:"Shreyas Deshmukh", ini:"SD", color:"#374151", company:"BI solutions Pvt Ltd", tech:"None", location:"Pune"},
+  {name:"Shubham Chavan", ini:"SC", color:"#0F766E", company:"HyPhen Studio Pvt Ltd", tech:"None", location:"Pune"},
+  {name:"rohit kakde", ini:"RK", color:"#15803D", company:"TCS", tech:"None", location:"Pune"},
+  {name:"Vivek Joshi", ini:"VJ", color:"#92400E", company:"OG Advertising", tech:"None", location:"Pune"},
+  {name:"Sagar Barhate", ini:"SB", color:"#1a3a5c", company:"VP Mobitech pvt Ltd", tech:"None", location:"Pune"},
+  {name:"Vishal Tayde", ini:"VT", color:"#E8581A", company:"PTB Solutions Pvt Ltd", tech:"None", location:"Pune"},
+  {name:"Sonali Harke", ini:"SH", color:"#1D4ED8", company:"Homeshub", tech:"None", location:"Pune"},
+  {name:"Lovepreet Singh", ini:"LS", color:"#7C3AED", company:"HomesHub", tech:"None", location:"Pune"},
+  {name:"Pallavi Fattepure", ini:"PF", color:"#059669", company:"Wipro", tech:"None", location:"Pune"},
+  {name:"rushikesh Dalvi", ini:"RD", color:"#B45309", company:"Tech Mahindra", tech:"None", location:"Pune"},
+  {name:"Yogesh Naikwadi", ini:"YN", color:"#0E7490", company:"Innovar Technologies Pvt Ltd", tech:"None", location:"Pune"},
+  {name:"Shubham Hinagne", ini:"SH", color:"#9D174D", company:"Vidushi", tech:"None", location:"Pune"},
+  {name:"prashant shelar", ini:"PS", color:"#374151", company:"bitwise", tech:"None", location:"Pune"},
+  {name:"Durgesh Pawar", ini:"DP", color:"#0F766E", company:"zento", tech:"None", location:"Pune"},
+  {name:"harish", ini:"HA", color:"#15803D", company:"cummins", tech:"None", location:"Pune"},
+  {name:"Pratik Kapase", ini:"PK", color:"#92400E", company:"IGT", tech:"None", location:"Pune"},
+  {name:"Prachi Waskar", ini:"PW", color:"#1a3a5c", company:"Techspwan Solutions pvt ltd", tech:"None", location:"Pune"},
+  {name:"Kalpesh Ahirrao", ini:"KA", color:"#E8581A", company:"Daynomark Controls Pvt Ltd", tech:"None", location:"Pune"},
+  {name:"Athrava Peshave", ini:"AP", color:"#1D4ED8", company:"sunbirloSoft Technologies Lts", tech:"None", location:"Pune"},
+  {name:"Prem sirvi", ini:"PS", color:"#7C3AED", company:"Accusia Pvt Ltd", tech:"None", location:"Pune"},
+  {name:"Nadim Sutar", ini:"NS", color:"#059669", company:"Cognizent", tech:"None", location:"Pune"},
+  {name:"Rushikesh Randive", ini:"RR", color:"#B45309", company:"softenger", tech:"None", location:"Pune"},
+  {name:"Parag Jadhav", ini:"PJ", color:"#0E7490", company:"None", tech:"None", location:"Pune"},
+  {name:"Shubham More", ini:"SM", color:"#9D174D", company:"Infosys", tech:"None", location:"Pune"},
+  {name:"Nishigandha Kale", ini:"NK", color:"#374151", company:"Capgemini", tech:"None", location:"Pune"},
+  {name:"Priyanka Kale", ini:"PK", color:"#0F766E", company:"Capgemini", tech:"None", location:"Pune"},
+  {name:"Maheshwari Pimpale", ini:"MP", color:"#15803D", company:"Atos", tech:"None", location:"Pune"},
+  {name:"Omkar Nikam", ini:"ON", color:"#92400E", company:"Wipro", tech:"None", location:"Pune"},
+  {name:"Saurabh Nimase", ini:"SN", color:"#1a3a5c", company:"GS Labs", tech:"None", location:"Pune"},
+  {name:"Manish Naik", ini:"MN", color:"#E8581A", company:"Infosys", tech:"None", location:"Pune"},
+  {name:"Sheshadri Jamnik", ini:"SJ", color:"#1D4ED8", company:"None", tech:"None", location:"Pune"},
+  {name:"Amruta Gavali", ini:"AG", color:"#7C3AED", company:"logix technologies,pune", tech:"Software Test Enginee", location:"Pune"},
+  {name:"Gaurav Patil", ini:"GP", color:"#059669", company:"None", tech:"None", location:"Pune"},
+  {name:"Kiran Murkute", ini:"KM", color:"#B45309", company:"None", tech:"None", location:"Pune"},
+  {name:"Akshay Bansode", ini:"AB", color:"#0E7490", company:"Demand Ups Media", tech:"None", location:"Pune"},
+  {name:"Shubham Panchal", ini:"SP", color:"#9D174D", company:"Accenture", tech:"None", location:"Pune"},
+  {name:"Divya Sahare", ini:"DS", color:"#374151", company:"Infosys", tech:"None", location:"Pune"},
+  {name:"Vaishanvi Vasmatkar", ini:"VV", color:"#0F766E", company:"Infosys", tech:"None", location:"Pune"},
+  {name:"Pranav Kumbhar", ini:"PK", color:"#15803D", company:"Infosys", tech:"Android Devloper", location:"Pune"},
+  {name:"Prashant Patil", ini:"PP", color:"#92400E", company:"None", tech:"None", location:"Pune"},
+  {name:"Vaibhav Dhavale", ini:"VD", color:"#1a3a5c", company:"Cognizent", tech:"None", location:"Pune"},
+  {name:"Akshay Newaskar", ini:"AN", color:"#E8581A", company:"Capgemini", tech:"None", location:"Pune"},
+  {name:"Sagar Magar", ini:"SM", color:"#1D4ED8", company:"TCS", tech:"None", location:"Pune"},
+  {name:"Sachin Rathod", ini:"SR", color:"#7C3AED", company:"TCS", tech:"None", location:"Pune"},
+  {name:"Saurabh Gupta", ini:"SG", color:"#059669", company:"Extraedge Pvt Ltd", tech:"None", location:"Pune"},
+  {name:"Akshay Nadgire", ini:"AN", color:"#B45309", company:"Sagacity", tech:"Full stack Developer", location:"Pune"},
+  {name:"Anurag Thakre", ini:"AT", color:"#0E7490", company:"Linescripts", tech:"Full stack Python", location:"Pune"},
+  {name:"Gaurav Patil", ini:"GP", color:"#9D174D", company:"Placed in", tech:"Web Developer", location:"Pune"},
+  {name:"Mayuri Chede", ini:"MC", color:"#374151", company:"TAXBLOCK", tech:"Full stack python", location:"Pune"},
+  {name:"Nishigandha Baghul", ini:"NB", color:"#0F766E", company:"Placed in Capgemini", tech:"Software Engineer", location:"Pune"},
+  {name:"Pravin Pimpale", ini:"PP", color:"#15803D", company:"canaris", tech:"Full stack Java", location:"Pune"},
+  {name:"Rohit Joshi", ini:"RJ", color:"#92400E", company:"Infosys", tech:"Software Engineer", location:"Pune"},
+  {name:"Rohan Mahadik", ini:"RM", color:"#1a3a5c", company:"Lentra AI", tech:"Full stack Java", location:"Pune"},
+  {name:"Sanket Gunjekar", ini:"SG", color:"#E8581A", company:"Codelattice", tech:"Full stack Python", location:"Pune"},
+  {name:"Saurabh Gaikwad", ini:"SG", color:"#1D4ED8", company:"Oasis Infobyte", tech:"Full stack Python", location:"Pune"},
+  {name:"Shraddha Kale", ini:"SK", color:"#7C3AED", company:"Appmart", tech:"Full stack java", location:"Pune"},
+  {name:"Shubham Kekane", ini:"SK", color:"#059669", company:"Hexagone", tech:"Python Developer", location:"Pune"},
+  {name:"Shriraj kolhe", ini:"SK", color:"#B45309", company:"Lentra AI", tech:"Full stack java", location:"Pune"},
+  {name:"Tejal Ramdasi", ini:"TR", color:"#0E7490", company:"Atos", tech:"Software Engineer", location:"Pune"},
+  {name:"Tejas Agarkar", ini:"TA", color:"#9D174D", company:"Placed in", tech:"Full stack Java", location:"Pune"},
+  {name:"Yogesh Aghav", ini:"YA", color:"#374151", company:"Placed in", tech:"Full stack Python", location:"Pune"},
+  {name:"Pooja Pawar", ini:"PP", color:"#0F766E", company:"Appmart", tech:"Full stack Python", location:"Pune"},
+  {name:"Kiran Zumbar Bhagat", ini:"KZ", color:"#15803D", company:"Appineers", tech:"Android Developer", location:"Pune"},
+  {name:"Rohit Kalkar", ini:"RK", color:"#92400E", company:"Sparkan IT solutions PVT LTD", tech:"Android Developer", location:"Pune"},
+  {name:"Urvi Mudlier", ini:"UM", color:"#1a3a5c", company:"Hexaware", tech:"Software Engineer", location:"Pune"},
+  {name:"Abhishek Kambale", ini:"AK", color:"#E8581A", company:"TCS", tech:"software Engineer", location:"Pune"},
+  {name:"shubham More", ini:"SM", color:"#1D4ED8", company:"Infosys", tech:"Full stack Web", location:"Pune"},
+  {name:"Shekhar Dudhal", ini:"SD", color:"#7C3AED", company:"None", tech:"Java Developer", location:"Pune"},
+  {name:"Anita Gaikwad", ini:"AG", color:"#059669", company:"Appiniers", tech:"Android Developer", location:"Pune"},
+  {name:"Ram Alure", ini:"RA", color:"#B45309", company:"Capgemini", tech:"Java Developer", location:"Pune"},
+  {name:"Prathmesh Kulkarni", ini:"PK", color:"#0E7490", company:"Cognizent", tech:"Analyst - Java", location:"Pune"},
+  {name:"Gaurav Hiwase", ini:"GH", color:"#9D174D", company:"Intleect Design Arena Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Shubham Kekane", ini:"SK", color:"#374151", company:"X form Technologies Pvt Ltd", tech:"Full stack Developer", location:"Pune"},
+  {name:"Mayuri Sonawane", ini:"MS", color:"#0F766E", company:"Cybage", tech:"Software Engineer", location:"Pune"},
+  {name:"Viajy M", ini:"VM", color:"#15803D", company:"Oracle", tech:"Software Engineer", location:"Pune"},
+  {name:"Subodh Gupta", ini:"SG", color:"#92400E", company:"Extraedge Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Ganesh tugave", ini:"GT", color:"#1a3a5c", company:"TCS", tech:"Software Engineer", location:"Pune"},
+  {name:"Sachin More", ini:"SM", color:"#E8581A", company:"TCS", tech:"IOS", location:"Pune"},
+  {name:"Triveni Sabale", ini:"TS", color:"#1D4ED8", company:"Itcube Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Suraj Phadtare", ini:"SP", color:"#7C3AED", company:"Itcube Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"samadhan Yadav", ini:"SY", color:"#059669", company:"Vspace software", tech:"Android", location:"Pune"},
+  {name:"Shilpa Jagdale", ini:"SJ", color:"#B45309", company:"Eeshana Solutions Inc", tech:"Software Engineer", location:"Pune"},
+  {name:"Anjali Yadav", ini:"AY", color:"#0E7490", company:"Infotech Pvt Ltd", tech:"Software Engineer", location:"Pune"},
+  {name:"Komal Koli", ini:"KK", color:"#9D174D", company:"Sudnya Infotech", tech:"Software Engineer", location:"Pune"},
+  {name:"Sayali Mali", ini:"SM", color:"#374151", company:"Sudnya Infotech", tech:"Software Engineer", location:"Pune"},
+  {name:"Aishwarya Dighe", ini:"AD", color:"#0F766E", company:"Sudnya Infotech", tech:"Software Engineer", location:"Pune"},
+  {name:"Balaji Mane", ini:"BM", color:"#15803D", company:"SYSgnex", tech:"Software Engineer", location:"Pune"},
+  {name:"Aniket Shinde", ini:"AS", color:"#92400E", company:"Sudnya Infotech", tech:"Software Engineer", location:"Pune"},
+  {name:"Amit W", ini:"AW", color:"#1a3a5c", company:"Vidushi Infotech", tech:"Java Developer", location:"Pune"},
+  {name:"Disha Koparde", ini:"DK", color:"#E8581A", company:"QlC Pvt Ltd", tech:"Java Developer", location:"Pune"},
+  {name:"Sakshi Pandey", ini:"SP", color:"#1D4ED8", company:"Sudnya Infotech", tech:"Software Engineer", location:"Pune"},
+  {name:"Tejal Patel", ini:"TP", color:"#7C3AED", company:"Meotor Pvt Ltd", tech:"Software Engineer", location:"Pune"},
+  {name:"Maya Gunjal", ini:"MG", color:"#059669", company:"Expert Global Solutions Pvt Ltd", tech:"Java", location:"Pune"},
+  {name:"surabhi Lakhotiya", ini:"SL", color:"#B45309", company:"Probi Solution Pvt Ltd", tech:"Java Developer", location:"Pune"},
+  {name:"Satish Godase", ini:"SG", color:"#0E7490", company:"SYS Tech Pvt Ltd", tech:"Java Developer", location:"Pune"},
+  {name:"Tejaswini Dhapate", ini:"TD", color:"#9D174D", company:"WalkinHawk IT Solutions Pvt Ltd", tech:"Java Developer", location:"Pune"},
+  {name:"Pallavi Mane", ini:"PM", color:"#374151", company:"WalkinHawk IT Solutions Pvt Ltd", tech:"Java Developer", location:"Pune"},
+  {name:"Prashant Dukare", ini:"PD", color:"#0F766E", company:"WalkinHawk IT Solutions Pvt Ltd", tech:"Java Developer", location:"Pune"},
+  {name:"Rajani Patil", ini:"RP", color:"#15803D", company:"WalkinHawk IT Solutions Pvt Ltd", tech:"Java Developer", location:"Pune"},
+  {name:"Aniket Kamitkar", ini:"AK", color:"#92400E", company:"WalkinHawk IT Solutions Pvt Ltd", tech:"Java Developer", location:"Pune"},
+  {name:"Rahul Bothe", ini:"RB", color:"#1a3a5c", company:"WalkinHawk IT Solutions Pvt Ltd", tech:"Java Developer", location:"Pune"},
+  {name:"Sandesh Gujar", ini:"SG", color:"#E8581A", company:"WalkinHawk IT Solutions Pvt Ltd", tech:"Java Developer", location:"Pune"},
+  {name:"Ashwin Kambale", ini:"AK", color:"#1D4ED8", company:"Game cloud Pvt Ltd", tech:"Testing", location:"Pune"},
+  {name:"Sagar Patil", ini:"SP", color:"#7C3AED", company:"Game cloud Pvt Ltd", tech:"Testing", location:"Pune"},
+  {name:"Hem Mankad", ini:"HM", color:"#059669", company:"Fotune Pvt Ltd", tech:"Java Developer", location:"Pune"},
+  {name:"Sandeep Rode", ini:"SR", color:"#B45309", company:"Vidushi Infotech", tech:"Web developer", location:"Pune"},
+  {name:"Aniket Kanitkar", ini:"AK", color:"#0E7490", company:"Transworld Technologies Pvt Ltd", tech:"Web developer", location:"Pune"},
+  {name:"Abhishek Kumar", ini:"AK", color:"#9D174D", company:"Transworld Technologies Pvt Ltd", tech:"Web developer", location:"Pune"},
+  {name:"Rupali Pande", ini:"RP", color:"#374151", company:"Transworld Technologies Pvt Ltd", tech:"Web developer", location:"Pune"},
+  {name:"Priya Pise", ini:"PP", color:"#0F766E", company:"Artificials Machins Pvt Ltd", tech:"Java Developer", location:"Pune"},
+  {name:"Sneha Chonnad", ini:"SC", color:"#15803D", company:"cognizent", tech:"Tester", location:"Pune"},
+  {name:"Snehal Deshmukh", ini:"SD", color:"#92400E", company:"TCS", tech:"Software Testing", location:"Pune"},
+  {name:"Venktesh Naidu", ini:"VN", color:"#1a3a5c", company:"Atto Technologies", tech:"Software engineer", location:"Pune"},
+  {name:"Abhishek Nagpure", ini:"AN", color:"#E8581A", company:"Silver globe soft", tech:"Android Developer", location:"Pune"},
+  {name:"Rohan Patil", ini:"RP", color:"#1D4ED8", company:"L&T Infotech", tech:"Software Engineer", location:"Mumbai"},
+  {name:"Varsha Nair", ini:"VN", color:"#7C3AED", company:"Accenture", tech:"Software Engineer", location:"Pune"},
+  {name:"Aishwarya Purkar", ini:"AP", color:"#059669", company:"Atto Technologies", tech:"Android Developer", location:"Pune"},
+  {name:"akshay ambhure", ini:"AA", color:"#B45309", company:"Bajaj Finserve", tech:"Software Engineer", location:"Pune"},
+  {name:"Aishwarya Mense", ini:"AM", color:"#0E7490", company:"Syntel", tech:"Software Engineer", location:"Pune"},
+  {name:"Balaprasad Bhojane", ini:"BB", color:"#9D174D", company:"Syntel", tech:"Software Engineer", location:"Pune"},
+  {name:"Prashant Dukare", ini:"PD", color:"#374151", company:"Maxgen Technologies", tech:"Web Develeoper", location:"Pune"},
+  {name:"Pallavi Mane", ini:"PM", color:"#0F766E", company:"Inspireminds Pvt Ltd", tech:"Android", location:"Pune"},
+  {name:"Bhushan Deshmukh", ini:"BD", color:"#15803D", company:"Telemerge Pvt Ltd", tech:"Iphone", location:"Pune"},
+  {name:"Shubham Agrawal", ini:"SA", color:"#92400E", company:"Telemerge Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Yogita G", ini:"YG", color:"#1a3a5c", company:"E falco Motors", tech:"Software Engineer", location:"Pune"},
+  {name:"Mayuri Bhujbal", ini:"MB", color:"#E8581A", company:"E falco Motors", tech:"Software Engineer", location:"Pune"},
+  {name:"Shubham R", ini:"SR", color:"#1D4ED8", company:"E falco Motors", tech:"Software Engineer", location:"Pune"},
+  {name:"Sandeep Khandagale", ini:"SK", color:"#7C3AED", company:"Minetech Solutions", tech:"Software Engineer", location:"Benglore"},
+  {name:"Ashwin Jawale", ini:"AJ", color:"#059669", company:"Minetech Solutions", tech:"Software Engineer", location:"Benglore"},
+  {name:"Tejas Sawant", ini:"TS", color:"#B45309", company:"Minetech Solutions", tech:"Software Engineer", location:"Benglore"},
+  {name:"Shubhangi Sonawane", ini:"SS", color:"#0E7490", company:"Minetech Solutions", tech:"Software Engineer", location:"Benglore"},
+  {name:"Sohail shaikh", ini:"SS", color:"#9D174D", company:"Accenture", tech:"Software Engineer", location:"Pune"},
+  {name:"Suhas Patil", ini:"SP", color:"#374151", company:"Amplino Pvt Ltd", tech:"Java Developer", location:"Pune"},
+  {name:"Vipul Oswal", ini:"VO", color:"#0F766E", company:"Atto Technologies", tech:"Software Engineer", location:"Pune"},
+  {name:"Wasim Sayyad", ini:"WS", color:"#15803D", company:"Tripbrip Pvt Ltd", tech:"Android", location:"Pune"},
+  {name:"Meenakshi Ahirrao", ini:"MA", color:"#92400E", company:"GA Software solutions Pvt Ltd", tech:"Android Developer", location:"Pune"},
+  {name:"Pankaj Rawat", ini:"PR", color:"#1a3a5c", company:"Destec Solutions Pvt Ltd", tech:"Software Engineer", location:"Delhi"},
+  {name:"Ankita Maundekar", ini:"AM", color:"#E8581A", company:"Shivrai Technologies", tech:"Software Engineer", location:"Pune"},
+  {name:"Akshay Punekar", ini:"AP", color:"#1D4ED8", company:"Softenger Pvt Ltd", tech:"Software Engineer", location:"Pune"},
+  {name:"Harshal Waghmare", ini:"HW", color:"#7C3AED", company:"RevaTech Software solutions", tech:"Java Developer", location:"Pune"},
+  {name:"Padmaja Nair", ini:"PN", color:"#059669", company:"Data Technologies Pvt Ltd", tech:"Software Engineer", location:"Pune"},
+  {name:"Aniruddha Bondal", ini:"AB", color:"#B45309", company:"SSP Technologies Pvt Ltd", tech:"Java Developer", location:"Pune"},
+  {name:"shubham Raut", ini:"SR", color:"#0E7490", company:"Axontech Pvt Ltd", tech:"Software Engineer", location:"Pune"},
+  {name:"Aniruddha Bondal", ini:"AB", color:"#9D174D", company:"Trestal Lab Pvt Lab", tech:"Software Engineer", location:"BEnglore"},
+  {name:"Priyanka Jagtap", ini:"PJ", color:"#374151", company:"Transworld Technologies Pvt Ltd", tech:"Software Engineer", location:"Pune"},
+  {name:"Gaurav Mahale", ini:"GM", color:"#0F766E", company:"Cognizent", tech:"Software Engineer", location:"Pune"},
+  {name:"Sania Navale", ini:"SN", color:"#15803D", company:"Cognizent", tech:"Software Engineer", location:"Pune"},
+  {name:"Prerana Navale", ini:"PN", color:"#92400E", company:"Shivrai Technologies", tech:"Android", location:"Pune"},
+  {name:"Shubham Raut", ini:"SR", color:"#1a3a5c", company:"Axontech Pvt Ltd", tech:"Software Engineer", location:"Pune"},
+  {name:"Jaykrishna Nimbalkar", ini:"JN", color:"#E8581A", company:"Madcode Technologies", tech:"Java Developer", location:"Pune"},
+  {name:"Vaibhav Wachakal", ini:"VW", color:"#1D4ED8", company:"Madcode Technologies", tech:"Java Developer", location:"Pune"},
+  {name:"Pushkar Dike", ini:"PD", color:"#7C3AED", company:"Milestores Pvt Ltd", tech:"Software Engineer", location:"Pune"},
+  {name:"Nilesh Waghamare", ini:"NW", color:"#059669", company:"Bizmotech", tech:"Software Engineer", location:"Pune"},
+  {name:"Swati wakchoure", ini:"SW", color:"#B45309", company:"Bizmotech", tech:"Android", location:"Pune"},
+  {name:"Kiran Patole", ini:"KP", color:"#0E7490", company:"TCS", tech:"Software Engineer", location:"Pune"},
+  {name:"Pranita G", ini:"PG", color:"#9D174D", company:"Infosolutions Pvt Ltd", tech:"Software Engineer", location:"Benglore"},
+  {name:"Pooja Mane", ini:"PM", color:"#374151", company:"Devman Technologies", tech:"Tester", location:"Pune"},
+  {name:"Supriya Yadav", ini:"SY", color:"#0F766E", company:"Devman Technologies", tech:"Tester", location:"Pune"},
+  {name:"Bhagwan Dongare", ini:"BD", color:"#15803D", company:"Siddhicare india Pvt Ltd", tech:"Software Engineer", location:"Pune"},
+  {name:"Rahul Dongare", ini:"RD", color:"#92400E", company:"Siddhicare india Pvt Ltd", tech:"Software Engineer", location:"Pune"},
+  {name:"Prajal Sangale", ini:"PS", color:"#1a3a5c", company:"Maxgen Technologies", tech:"Java Developer", location:"Pune"},
+  {name:"Vaibhav Kudake", ini:"VK", color:"#E8581A", company:"Bitwise", tech:"Java Developer", location:"Pune"},
+  {name:"Mahesh Wavhale", ini:"MW", color:"#1D4ED8", company:"Hub Matrix Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Sameer Pabale", ini:"SP", color:"#7C3AED", company:"Spero Health Care Pvt Ltd", tech:"Java Developer", location:"Pune"},
+  {name:"Trishali Jawade", ini:"TJ", color:"#059669", company:"Syscryption Pvt Ltd", tech:"Java Developer", location:"Pune"},
+  {name:"Kalyani Ausekar", ini:"KA", color:"#B45309", company:"Inherit Technolgies Pvt Lt", tech:"Software engineer", location:"Pune"},
+  {name:"Bhagyashree Kadam", ini:"BK", color:"#0E7490", company:"Dhruv Technologies Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Lakhan Chavan", ini:"LC", color:"#9D174D", company:"Cognizent", tech:"Software engineer", location:"Pune"},
+  {name:"Ganesh Gonge", ini:"GG", color:"#374151", company:"Univarsal Softech Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Dinesh Sawake", ini:"DS", color:"#0F766E", company:"Congnizent", tech:"Software engineer", location:"Pune"},
+  {name:"Rakesh Sangdikar", ini:"RS", color:"#15803D", company:"Capgemeni", tech:"Software engineer", location:"Pune"},
+  {name:"Prathmesh Phatak", ini:"PP", color:"#92400E", company:"BNT Soft Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Asawari Rankhambe", ini:"AR", color:"#1a3a5c", company:"Dhruv Technologies Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Swapnesh Agrawal", ini:"SA", color:"#E8581A", company:"Ileaf Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Vaibhav J.", ini:"VJ", color:"#1D4ED8", company:"Accusia Pvt Ltd", tech:"Java Developer", location:"Pune"},
+  {name:"Madhuri Bhramane", ini:"MB", color:"#7C3AED", company:"IndiaWeb Services", tech:"Tester", location:"Pune"},
+  {name:"Sandesh Gujar", ini:"SG", color:"#059669", company:"Upparthurst Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Nehal", ini:"NE", color:"#B45309", company:"Amdocs", tech:"Software engineer", location:"Pune"},
+  {name:"Nehal", ini:"NE", color:"#0E7490", company:"Bitwise", tech:"Software engineer", location:"Pune"},
+  {name:"susmita Kulkarni", ini:"SK", color:"#9D174D", company:"Kantar GDC Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Nikhil Soni", ini:"NS", color:"#374151", company:"Mindtree Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Pushkraj", ini:"PU", color:"#0F766E", company:"Code Platau Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Gaurav Nage", ini:"GN", color:"#15803D", company:"Exergesis Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Rafiya Qazi", ini:"RQ", color:"#92400E", company:"Network components Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Shailesh Kewat", ini:"SK", color:"#1a3a5c", company:"Innovar Technologies Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Onkar Khaladkar", ini:"OK", color:"#E8581A", company:"Definelabs Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Mukesh Bhati", ini:"MB", color:"#1D4ED8", company:"Infosys Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Ankur shinde", ini:"AS", color:"#7C3AED", company:"Magneto It Solutions Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Akshay", ini:"AK", color:"#059669", company:"TreesVista Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Lalit shinde", ini:"LS", color:"#B45309", company:"IBM", tech:"Software engineer", location:"Pune"},
+  {name:"Akhilesh", ini:"AK", color:"#0E7490", company:"Wipro", tech:"Software engineer", location:"Pune"},
+  {name:"Madhuri Bhramane", ini:"MB", color:"#9D174D", company:"Bitwise", tech:"Software engineer", location:"Pune"},
+  {name:"Amit Zarkar", ini:"AZ", color:"#374151", company:"Evoqis Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Rakesh", ini:"RA", color:"#0F766E", company:"Mactosys Pvt Ltd", tech:"Tester", location:"Pune"},
+  {name:"Pratik Kapse", ini:"PK", color:"#15803D", company:"Pentex Software Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Ravi Mohabe", ini:"RM", color:"#92400E", company:"Techhence It Solutions Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Sanaya Shah", ini:"SS", color:"#1a3a5c", company:"Hitachi Consulting", tech:"Software engineer", location:"Pune"},
+  {name:"Akshada", ini:"AK", color:"#E8581A", company:"Cognizent", tech:"Software engineer", location:"Pune"},
+  {name:"Ameen Md.", ini:"AM", color:"#1D4ED8", company:"Eclerx", tech:"Software engineer", location:"Pune"},
+  {name:"Laxman Adhav", ini:"LA", color:"#7C3AED", company:"Aloha technologies", tech:"Software engineer", location:"Pune"},
+  {name:"Maunika Pulikanti", ini:"MP", color:"#059669", company:"cuecorp Pvt ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Apeksha Kale", ini:"AK", color:"#B45309", company:"cuecorp Pvt ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Saksham Vivek", ini:"SV", color:"#0E7490", company:"Omnibridge  Technology", tech:"Software engineer", location:"Pune"},
+  {name:"Saurabh Kshirsagar", ini:"SK", color:"#9D174D", company:"Elite software Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"shubham Hinge", ini:"SH", color:"#374151", company:"MTDS Technologies Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Ganpat Malekar", ini:"GM", color:"#0F766E", company:"My Airmade Solutions Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Alfiya Sayyad", ini:"AS", color:"#15803D", company:"My Airmade Solutions Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Rakesh Ranjan", ini:"RR", color:"#92400E", company:"Drake software solutons Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Shivani Nagarkar", ini:"SN", color:"#1a3a5c", company:"Swaliya technologies Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Swapnali Khatile", ini:"SK", color:"#E8581A", company:"42 Mart Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Swapnali Khatile", ini:"SK", color:"#1D4ED8", company:"Cabinet Of Marketing", tech:"Software engineer", location:"Pune"},
+  {name:"Priyanka salunkhe", ini:"PS", color:"#7C3AED", company:"Umbrella Computing", tech:"Software engineer", location:"Pune"},
+  {name:"Sarita Kambale", ini:"SK", color:"#059669", company:"Umbrella Computing", tech:"Software engineer", location:"Pune"},
+  {name:"Prajkta Aher", ini:"PA", color:"#B45309", company:"Sdaemon Infotech Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Karan Jangde", ini:"KJ", color:"#0E7490", company:"Sademon Infotech Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Atika Khan", ini:"AK", color:"#9D174D", company:"Futurism Technologies", tech:"Software engineer", location:"Pune"},
+  {name:"Abhay Dasondhi", ini:"AD", color:"#374151", company:"Woxi software Llp Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Rajat Bhat", ini:"RB", color:"#0F766E", company:"Mplussoft Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Onkar Vibhate", ini:"OV", color:"#15803D", company:"Cybage", tech:"Android Developer", location:"Pune"},
+  {name:"Ashwini Bhagwat", ini:"AB", color:"#92400E", company:"BMC Software Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Atul Pawar", ini:"AP", color:"#1a3a5c", company:"Toll Pay Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Swapnil Ahire", ini:"SA", color:"#E8581A", company:"Capita", tech:"Software engineer", location:"Pune"},
+  {name:"Geeta Lambe", ini:"GL", color:"#1D4ED8", company:"SCMC PVt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Deepak chandapure", ini:"DC", color:"#7C3AED", company:"Extraedge Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Chetan Magar", ini:"CM", color:"#059669", company:"SCMC PVt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Anand Nimaje", ini:"AN", color:"#B45309", company:"Mobnititan Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Bhagyashree salgare", ini:"BS", color:"#0E7490", company:"Realizer Technologies", tech:"Software engineer", location:"Pune"},
+  {name:"Anuja Kotwal", ini:"AK", color:"#9D174D", company:"Smart Ship Hub Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Apeksha Tarate", ini:"AT", color:"#374151", company:"Cognizent", tech:"Software engineer", location:"Pune"},
+  {name:"Saloni Kamble", ini:"SK", color:"#0F766E", company:"Cognizent/Atos", tech:"Software engineer", location:"Pune"},
+  {name:"Rekha Takalkar", ini:"RT", color:"#15803D", company:"Synechron Technologies", tech:"Software engineer", location:"Pune"},
+  {name:"Gaurav Palaspagar", ini:"GP", color:"#92400E", company:"Smart Ship Hub Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Rishikesh Shirke", ini:"RS", color:"#1a3a5c", company:"Demand Ups Media", tech:"Software engineer", location:"Pune"},
+  {name:"sachin Chavan", ini:"SC", color:"#E8581A", company:"Network components Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Chetan Marathe", ini:"CM", color:"#1D4ED8", company:"Network components Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Roshan Thore", ini:"RT", color:"#7C3AED", company:"Ink in caps Pvt Ltd", tech:"Software engineer", location:"mumbai"},
+  {name:"Sakshi Bhumkar", ini:"SB", color:"#059669", company:"None", tech:"None", location:"Pune"},
+  {name:"Vaishnvi shirke", ini:"VS", color:"#B45309", company:"Sdaemon Infotech Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Sarita Kambale", ini:"SK", color:"#0E7490", company:"SoftInc Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Kishan Kachrola", ini:"KK", color:"#9D174D", company:"SoftInc Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Shivani Nagarkar", ini:"SN", color:"#374151", company:"SoftInc Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Nayan Mandlik", ini:"NM", color:"#0F766E", company:"SoftInc Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Wasim Shaikh", ini:"WS", color:"#15803D", company:"SoftInc Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Priyanka salunkhe", ini:"PS", color:"#92400E", company:"SoftInc Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Prachi Raut", ini:"PR", color:"#1a3a5c", company:"Drop Out Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Rutuja Menkudale", ini:"RM", color:"#E8581A", company:"Cognizent", tech:"Software engineer", location:"Pune"},
+  {name:"Jyoti Bhabad", ini:"JB", color:"#1D4ED8", company:"KPIT Technologies Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Rakesh Raut", ini:"RR", color:"#7C3AED", company:"Eamaras Technologies", tech:"Software engineer", location:"Pune"},
+  {name:"Rajani Kokate", ini:"RK", color:"#059669", company:"Infosys Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Suhas Patil", ini:"SP", color:"#B45309", company:"konecranes", tech:"Software engineer", location:"Pune"},
+  {name:"Aniruddha Ghongade", ini:"AG", color:"#0E7490", company:"SSP Technologies Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Kanhaiyya Jha", ini:"KJ", color:"#9D174D", company:"Mphasis Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Sagar Sawant", ini:"SS", color:"#374151", company:"Devman Technologies", tech:"Software engineer", location:"Pune"},
+  {name:"Vijay shinde", ini:"VS", color:"#0F766E", company:"Appiphy Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Bhagyshree Dahale", ini:"BD", color:"#15803D", company:"GA Technologies Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Hemant Thakare", ini:"HT", color:"#92400E", company:"Birla soft", tech:"Software engineer", location:"Pune"},
+  {name:"Sneha D", ini:"SD", color:"#1a3a5c", company:"Birla soft", tech:"Software engineer", location:"Pune"},
+  {name:"Anjali jojan", ini:"AJ", color:"#E8581A", company:"ASAP info pvt ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Chetan H", ini:"CH", color:"#1D4ED8", company:"Ink in caps Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Rajesh Mete", ini:"RM", color:"#7C3AED", company:"Ubitech soft Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Milind Narethe", ini:"MN", color:"#059669", company:"SSIT pvt ltd", tech:"Software engineer", location:"Nagpur"},
+  {name:"Bhagyshree K", ini:"BK", color:"#B45309", company:"Palvi India Technologies Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Swapnali Kakulate", ini:"SK", color:"#0E7490", company:"Palvi India Technologies Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Jayshree Gite", ini:"JG", color:"#9D174D", company:"Palvi India Technologies Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Sharmila Joshi", ini:"SJ", color:"#374151", company:"Mplussoft Pvt Ltd", tech:"Software engineer", location:"Pune"},
+  {name:"Maruti Garad", ini:"MG", color:"#0F766E", company:"Indexnine Technologies", tech:"Software Develper", location:"Pune"},
+  {name:"Sarthak Jangam", ini:"SJ", color:"#15803D", company:"Juno software Technology", tech:"Java Developer", location:"Pune"},
+  {name:"Rakesh Thakur", ini:"RT", color:"#92400E", company:"TCS", tech:"Software Develper", location:"Pune"},
+  {name:"Shreya Gore", ini:"SG", color:"#1a3a5c", company:"inpinite Solution", tech:"Software Tester", location:"Pune"},
+  {name:"Pooja Thakre", ini:"PT", color:"#E8581A", company:"Infodeal Technologies Pvt ltd", tech:"Software Develper", location:"Pune"},
+  {name:"Neha Rathod", ini:"NR", color:"#1D4ED8", company:"TCS", tech:"Software Develper", location:"Pune"},
+  {name:"Komal Bhadane", ini:"KB", color:"#7C3AED", company:"Infosys", tech:"Software Develper", location:"Pune"},
+  {name:"Raj khadke", ini:"RK", color:"#059669", company:"CodePlateau Technology Solutions", tech:"Software Engineer", location:"Pune"},
+  {name:"Pooja More", ini:"PM", color:"#B45309", company:"None", tech:"None", location:"Pune"},
+  {name:"Shrutika Kapse", ini:"SK", color:"#0E7490", company:"Infosys", tech:"Software Engineer", location:"Pune"},
+  {name:"Sachin Chavan", ini:"SC", color:"#9D174D", company:"Network Components", tech:"Devops", location:"Pune"},
+  {name:"Chetan Marathe", ini:"CM", color:"#374151", company:"Network Components", tech:"Android Developer", location:"Pune"},
+  {name:"Gaurav Palaspagar", ini:"GP", color:"#0F766E", company:"Samart Ship Hub", tech:"Software Tester", location:"Pune"},
+  {name:"Anuja Kotwal", ini:"AK", color:"#15803D", company:"Samart Ship Hub", tech:"Software Tester", location:"Pune"},
+  {name:"Rusikesh Shirke", ini:"RS", color:"#92400E", company:"Demand Ups Media", tech:"Web Developer", location:"Pune"},
+  {name:"Roshan Thore", ini:"RT", color:"#1a3a5c", company:"InkIn Caps", tech:"Web Developer", location:"Mumbai"},
+  {name:"Abhijeet Nichang", ini:"AN", color:"#E8581A", company:"360 Realtors", tech:"Web Developer", location:"Pune"},
+  {name:"Pratik Dhumal", ini:"PD", color:"#1D4ED8", company:"Cyperts Digital Solutions", tech:"Java Developer - Intern", location:"Pune"},
+  {name:"Rupesh Dhamdhare", ini:"RD", color:"#7C3AED", company:"Daps Software", tech:"Angular Developer", location:"Pune"},
+  {name:"Omakr Sathe", ini:"OS", color:"#059669", company:"Metapercept Technology Services", tech:"Jr.Software Developer", location:"Pune"},
+  {name:"Pooja Jangle", ini:"PJ", color:"#B45309", company:"Tech Alchemy", tech:"Mean Stack Developer", location:"Pune"},
+  {name:"Nutan Thakare", ini:"NT", color:"#0E7490", company:"Shah Solutions", tech:"Android Developer", location:"Pune"},
+  {name:"Parag  Jadhav", ini:"PJ", color:"#9D174D", company:"Aloha technologies", tech:"Software Develper", location:"Pune"},
+  {name:"Saurabh Nimse", ini:"SN", color:"#374151", company:"Dynamic 365", tech:"PowerBi developer at GS Lab", location:"Pune"},
+  {name:"Anagha Rathod", ini:"AR", color:"#0F766E", company:"Infosys", tech:"Software Develper", location:"Pune"},
+  {name:"Kshitija Tapsi", ini:"KT", color:"#15803D", company:"Tata Communications Ltd", tech:"Software Develper", location:"Pune"},
+  {name:"Swapnil Gajghate", ini:"SG", color:"#92400E", company:"Trigyn Technologies Ltd", tech:"Software Engineer", location:"Pune"},
+  {name:"Subhash Jade", ini:"SJ", color:"#1a3a5c", company:"KPIT Technologies Limited,", tech:"Software Development Engineer", location:"Bangalore"},
+  {name:"Ajinkya Kote", ini:"AK", color:"#E8581A", company:"TGC Technologies Pvt Ltd (The Gamification Company)", tech:"Web Developer", location:"Pune"},
+  {name:"Srushti Nikam", ini:"SN", color:"#1D4ED8", company:"Suma Soft", tech:"Software Engineer", location:"Pune"},
+  {name:"Valay Dighade", ini:"VD", color:"#7C3AED", company:"Creaxt INC", tech:"Software Develper", location:"Pune"},
+  {name:"Shruti Nandkishor Velhal", ini:"SN", color:"#059669", company:"Rudder Analytics", tech:"Assoicate Analist", location:"Pune"},
+  {name:"Chaitrali Khanekar", ini:"CK", color:"#B45309", company:"None", tech:"Software Developer", location:"Pune"},
+  {name:"Nachiket Hole", ini:"NH", color:"#0E7490", company:"Wipro", tech:"Software Developer", location:"Pune"},
+  {name:"Akash Deshmukh", ini:"AD", color:"#9D174D", company:"Orbiting", tech:"QualiQuality Assurance", location:"Pune"},
+  {name:"Anurag Newase", ini:"AN", color:"#374151", company:"Mitroz Technology", tech:"Software Developer", location:"Pune"},
+  {name:"Gaurav Nage", ini:"GN", color:"#0F766E", company:"None", tech:"Software Developer", location:"Pune"},
+  {name:"Maruta Vaidya", ini:"MV", color:"#15803D", company:"Transunion", tech:"Software Testing", location:"Pune"},
+  {name:"Saurabh Upadhaye", ini:"SU", color:"#92400E", company:"Chandukaka Saraf and sons  Pvt Ltd", tech:"Software Testing", location:"Pune"},
+  {name:"Aniket Ugare", ini:"AU", color:"#1a3a5c", company:"None", tech:"Software Developer", location:"Pune"},
+  {name:"Aayush Jain", ini:"AJ", color:"#E8581A", company:"Profcyma Software", tech:"Web Devloper", location:"Pune"},
+  {name:"Nikhil Garde", ini:"NG", color:"#1D4ED8", company:"None", tech:"Software Developer", location:"Pune"},
+  {name:"Purva Tambat", ini:"PT", color:"#7C3AED", company:"CodSoft", tech:"Web Developer", location:"Pune"},
+  {name:"Pranav Jadhav", ini:"PJ", color:"#059669", company:"Lets GrowMore", tech:"Web Developer", location:"Pune"},
+  {name:"Gururaj Kamble", ini:"GK", color:"#B45309", company:"Deepthought Growth Mgnt System", tech:"Developer", location:"Pune"},
+  {name:"Sachin Shinde", ini:"SS", color:"#0E7490", company:"Rdelab Technologies Pvt Ltd", tech:"Web Developer", location:"Pune"},
+  {name:"Dnyaneshwar Patil", ini:"DP", color:"#9D174D", company:"Mobiloitte Technology", tech:"Web Developer", location:"Pune"},
+  {name:"Pushkraj Shevare", ini:"PS", color:"#374151", company:"Mobiloitte Technology", tech:"Web Developer", location:"Pune"},
+  {name:"Sahil Chavan", ini:"SC", color:"#0F766E", company:"Miscos Technologies", tech:"Android Developer", location:"Pune"},
+  {name:"Priya Chore", ini:"PC", color:"#15803D", company:"NSEIT LIMITED", tech:"Android Develope", location:"Pune"},
+  {name:"Tejas yeole", ini:"TY", color:"#92400E", company:"Sambrailo Technology Pvt Ltd", tech:"Full Stack java developer", location:"Pune"},
+  {name:"Nikhil Kohar", ini:"NK", color:"#1a3a5c", company:"Bitwise Developer", tech:"Java Developer", location:"Pune"},
+  {name:"Kaveri Sabale", ini:"KS", color:"#E8581A", company:"Acenture", tech:"Java Developer", location:"Pune"},
+  {name:"Gaurav Jadhav", ini:"GJ", color:"#1D4ED8", company:"Riser  Tech Hub", tech:"Nodejs Developer", location:"Pune"},
+  {name:"Ajinkya Jagtap", ini:"AJ", color:"#7C3AED", company:"Extraprenuers", tech:"Software Developer", location:"Pune"},
+  {name:"Akshay Chakre", ini:"AC", color:"#059669", company:"Tech Mahindra", tech:"Software Developer", location:"Pune"},
+  {name:"Anita C", ini:"AC", color:"#B45309", company:"Accenture", tech:"Software Developer", location:"Pune"},
+  {name:"Ashish Khandve", ini:"AK", color:"#0E7490", company:"Distilled", tech:"Software Developer", location:"Pune"},
+  {name:"Ashish Mule", ini:"AM", color:"#9D174D", company:"Accenture", tech:"Software Developer", location:"Pune"},
+  {name:"Vitthal Kekate", ini:"VK", color:"#374151", company:"Birlamedia Soft", tech:"Software Developer", location:"Pune"},
+  {name:"Girish Mane", ini:"GM", color:"#0F766E", company:"Bajaj Finserve", tech:"Software Developer", location:"Pune"},
+  {name:"Padmsinha Patil", ini:"PP", color:"#15803D", company:"Yukta Media", tech:"Software Developer", location:"Pune"},
+  {name:"Parkash Shelar", ini:"PS", color:"#92400E", company:"Bajaj Finserve", tech:"Software Developer", location:"Pune"},
+  {name:"Pranav Joshi", ini:"PJ", color:"#1a3a5c", company:"None", tech:"Software Developer", location:"Pune"},
+  {name:"Varsha Rathod", ini:"VR", color:"#E8581A", company:"None", tech:"Software Developer", location:"Pune"},
+  {name:"Vasundhara Gawade", ini:"VG", color:"#1D4ED8", company:"Sharyu Technosoft", tech:"Software Developer", location:"Pune"},
+  {name:"Vishal  Mandele", ini:"VM", color:"#7C3AED", company:"Sandesh Solutions Pvt Ltd", tech:"Software Developer", location:"Pune"},
+  {name:"Vijay Suryawasnshi", ini:"VS", color:"#059669", company:"Vision IT", tech:"Software Developer", location:"Pune"},
+  {name:"Vaibhav Mapare", ini:"VM", color:"#B45309", company:"Orcale", tech:"Software Developer", location:"Pune"},
+  {name:"Suraj Kale", ini:"SK", color:"#0E7490", company:"Wipro", tech:"Software Developer", location:"Pune"},
+  {name:"Sudhri Dongare", ini:"SD", color:"#9D174D", company:"Trianz", tech:"Software Developer", location:"Pune"},
+  {name:"Sandeep Hole", ini:"SH", color:"#374151", company:"Aurus Technology", tech:"Software Developer", location:"Pune"},
+  {name:"Shweta Bora", ini:"SB", color:"#0F766E", company:"Accenture", tech:"Software Developer", location:"Pune"},
+  {name:"Samadhan Patil", ini:"SP", color:"#15803D", company:"HSBC", tech:"Software Developer", location:"Pune"},
+  {name:"Rohit Pawar", ini:"RP", color:"#92400E", company:"Heyhub", tech:"Software Developer", location:"Pune"},
+  {name:"Rajshri lanjewar", ini:"RL", color:"#1a3a5c", company:"Logisctic Junction", tech:"Software Developer", location:"Pune"},
+  {name:"Rajendra Desale", ini:"RD", color:"#E8581A", company:"Synechron", tech:"Software Developer", location:"Pune"},
+  {name:"Rahul Patil", ini:"RP", color:"#1D4ED8", company:"Allstate Solution Pvt Ltd", tech:"Software Developer", location:"Pune"},
+  {name:"Rahul Marne", ini:"RM", color:"#7C3AED", company:"Aumni Techworks", tech:"Software Developer", location:"Pune"},
+  {name:"pooja Ghodake", ini:"PG", color:"#059669", company:"Capgemini", tech:"Software Developer", location:"Pune"},
+  {name:"Pankaj Purohit", ini:"PP", color:"#B45309", company:"Wipro", tech:"Software Developer", location:"Pune"},
+  {name:"Omsagar Gupta", ini:"OG", color:"#0E7490", company:"Infosys", tech:"Software Developer", location:"Pune"},
+  {name:"Nilesh Lohar", ini:"NL", color:"#9D174D", company:"Anchanto", tech:"Software Developer", location:"Pune"},
+  {name:"Nikhil Mahajan", ini:"NM", color:"#374151", company:"Entrata", tech:"Software Developer", location:"Pune"},
+  {name:"Mahesh Thorat", ini:"MT", color:"#0F766E", company:"Grass Technologies", tech:"Software Developer", location:"Pune"},
+  {name:"Mona Waikar", ini:"MW", color:"#15803D", company:"Wirpo", tech:"Software Developer", location:"Pune"},
+  {name:"Imran Shaikh", ini:"IS", color:"#92400E", company:"DTC Infotech", tech:"Software Developer", location:"Pune"},
+  {name:"Kundan Jadhav", ini:"KJ", color:"#1a3a5c", company:"Quick heal", tech:"Software Developer", location:"Pune"},
+  {name:"Jabbar Sayyad", ini:"JS", color:"#E8581A", company:"Kanix Infoetch", tech:"Software Developer", location:"Pune"},
+  {name:"Bhagyashri Tamboli", ini:"BT", color:"#1D4ED8", company:"Capgemini", tech:"Software Developer", location:"Pune"},
+  {name:"Deepali Wadgane", ini:"DW", color:"#7C3AED", company:"JPMC", tech:"Software Developer", location:"Pune"},
+  {name:"Ashwini Patil", ini:"AP", color:"#059669", company:"Drive Rite", tech:"Software Developer", location:"Pune"},
+  {name:"Ashwini Jawale", ini:"AJ", color:"#B45309", company:"Cognizant", tech:"Software Developer", location:"Pune"},
+  {name:"Aswari Rankhambe", ini:"AR", color:"#0E7490", company:"Affilam Technologies", tech:"Software Developer", location:"Pune"},
+  {name:"Amol Wagare", ini:"AW", color:"#9D174D", company:"Agilied Technologies", tech:"Software Developer", location:"Pune"},
+  {name:"Aditya Sawant", ini:"AS", color:"#374151", company:"Big Rattel Technologies", tech:"Software Developer", location:"Pune"},
+  {name:"Abhishekh Nagpure", ini:"AN", color:"#0F766E", company:"Mobisoft Infotech", tech:"Software Developer", location:"Pune"},
+  {name:"Abhishekh Kulkarni", ini:"AK", color:"#15803D", company:"Finzly", tech:"Software Developer", location:"Pune"},
+  {name:"Ajinkaya Jagtap", ini:"AJ", color:"#92400E", company:"Extraprenuers", tech:"Software Developer", location:"Pune"},
+  {name:"Supriya Ravan", ini:"SR", color:"#1a3a5c", company:"Tata Communications Ltd", tech:"Software Developer", location:"Pune"},
+  {name:"Mayur Walhe", ini:"MW", color:"#E8581A", company:"IBM", tech:"None", location:"Pune"},
+  {name:"Pratik shah", ini:"PS", color:"#1D4ED8", company:"Seimens Digital Software Pvt Ltd", tech:"None", location:"Pune"},
+  {name:"Swanand Mehta", ini:"SM", color:"#7C3AED", company:"KPIT", tech:"None", location:"Pune"},
+  {name:"Sumeet Hulsulkar", ini:"SH", color:"#059669", company:"None", tech:"None", location:"Pune"},
+  {name:"Rohit Raut", ini:"RR", color:"#B45309", company:"SysTools", tech:"Software Developer", location:"Pune"},
+  {name:"Pratiksha Jagtap", ini:"PJ", color:"#0E7490", company:"Accenture", tech:"Software Developer", location:"Pune"},
+  {name:"Tushar Shinde", ini:"TS", color:"#9D174D", company:"TCS", tech:"Software Developer", location:"Pune"},
+  {name:"Pranav Dhani", ini:"PD", color:"#374151", company:"Emtec Digital", tech:"Trainee Software Engineer", location:"Pune"},
+  {name:"Rakshanda Jadhav", ini:"RJ", color:"#0F766E", company:"Magna Electronics", tech:"Software Enginee", location:"pune"},
+  {name:"Priyanka Thorave", ini:"PT", color:"#15803D", company:"Tata consultancy services", tech:"System Engineer", location:"pune"},
+  {name:"Shubhangi Tenkale", ini:"ST", color:"#92400E", company:"Ubisoft", tech:"Game Tester", location:"pune"},
+  {name:"Riya Waghmare", ini:"RW", color:"#1a3a5c", company:"Elirarf Technology", tech:"Data Analytis", location:"Pune"},
+  {name:"Ayush Jain", ini:"AJ", color:"#E8581A", company:"SMS Media Pvt ltd", tech:"Software Developer", location:"Pune"},
+  {name:"Mayur Divekar", ini:"MD", color:"#1D4ED8", company:"GTL INFOTECH", tech:"Full Stack Developer", location:"Pune"},
+  {name:"Shravani Joshi", ini:"SJ", color:"#7C3AED", company:"Cloud Infotechs", tech:"Frontend Developer", location:"Pune"},
+  {name:"Shekhar Podutwar", ini:"SP", color:"#059669", company:"Yovont", tech:"Software  Eng", location:"Pune"},
+  {name:"Akshta Mahamuni", ini:"AM", color:"#B45309", company:"Altera Health", tech:"Software  Eng", location:"Pune"},
+  {name:"Sakshi shinde", ini:"SS", color:"#0E7490", company:"None", tech:"None", location:"Pune"},
+  {name:"Prachi Dubal", ini:"PD", color:"#9D174D", company:"HERE Technologies", tech:"Data Analytis", location:"Mumbai"},
+  {name:"Sanket Kachare", ini:"SK", color:"#374151", company:"COLEDA B2B", tech:"PHP Developer", location:"Pune"},
+  {name:"Siddharth Phatke", ini:"SP", color:"#0F766E", company:"Capgemini", tech:"Software Developer", location:"Pune"},
+  {name:"Kunal Wadile", ini:"KW", color:"#15803D", company:"Appristine Technologies Pvt Ltd", tech:"Web Devloper", location:"Pune"},
+  {name:"Avishkar Shinde", ini:"AS", color:"#92400E", company:"Lentra AI", tech:"Full stack Java", location:"Pune"},
+  {name:"Yuvraj Nanaware", ini:"YN", color:"#1a3a5c", company:"Lentra AI", tech:"Full stack Java", location:"Pune"},
+  {name:"Prajwal Chordiya", ini:"PC", color:"#E8581A", company:"Lentra AI", tech:"Full stack Java", location:"Pune"},
+  {name:"Nikhil Kharat", ini:"NK", color:"#1D4ED8", company:"Cybermate Software Technologies Pvt Ltd", tech:"Java devloper", location:"Pune"},
+  {name:"Jitesh Patle", ini:"JP", color:"#7C3AED", company:"Cybermate Software Technologies Pvt Ltd", tech:"Java devloper", location:"Pune"},
+  {name:"Vishal Badade", ini:"VB", color:"#059669", company:"Cybermate Software Technologies Pvt Ltd", tech:"Java devloper", location:"Pune"},
+  {name:"Shailesh Chavan", ini:"SC", color:"#B45309", company:"Yash technology", tech:"Fullstack Developer", location:"Pune"},
+  {name:"Vaishnavi Jadhav", ini:"VJ", color:"#0E7490", company:"Yash technology", tech:"Fullstack Developer", location:"Pune"},
+  {name:"Pushkaraj Shevare", ini:"PS", color:"#9D174D", company:"AB Software Pvt Ltd", tech:"Fullstack Developer", location:"Pune"},
+  {name:"Sneha Datir", ini:"SD", color:"#374151", company:"D10X", tech:"Web Developer", location:"Pune"},
+  {name:"Rahul Kardile", ini:"RK", color:"#0F766E", company:"Lentra AI", tech:"Fullstack Developer", location:"Pune"},
+  {name:"Sushant Digraskar", ini:"SD", color:"#15803D", company:"Internate Soft", tech:"Android Developer", location:"Pune"},
+  {name:"Pranav Bhalerao", ini:"PB", color:"#92400E", company:"Internate Soft", tech:"Android Developer", location:"Pune"},
+  {name:"Pallavi Gaikwad", ini:"PG", color:"#1a3a5c", company:"Weplate Technologies", tech:"Flutter Developer", location:"Pune"},
+  {name:"Prajwal Pawar", ini:"PP", color:"#E8581A", company:"SKILHAT BIZSOL LLC", tech:"Frontend Developer", location:"Pune"},
+  {name:"Ritesh Pawar", ini:"RP", color:"#1D4ED8", company:"Capgemini", tech:"Developer", location:"Pune"},
+  {name:"Ankit Mene", ini:"AM", color:"#7C3AED", company:"Globant", tech:"Developer", location:"Pune"},
+  {name:"Atharva Pitke", ini:"AP", color:"#059669", company:"Inditronics", tech:"Data Analytis", location:"Pune"},
+  {name:"Swati Patil", ini:"SP", color:"#B45309", company:"Inditronics", tech:"Data Analytis", location:"Pune"},
+  {name:"Prerana Rajput", ini:"PR", color:"#0E7490", company:"Inditronics", tech:"Data Analytis", location:"Pune"},
+  {name:"Anand Pande", ini:"AP", color:"#9D174D", company:"Inditronics", tech:"Full Stack Developer", location:"Pune"},
+  {name:"Nisha Nagdeve", ini:"NN", color:"#374151", company:"Inditronics", tech:"Full Stack Developer", location:"Pune"},
+  {name:"Amaan Shaikh", ini:"AS", color:"#0F766E", company:"Inditronics", tech:"Data Analytis", location:"Pune"},
+  {name:"Shivesh Borse", ini:"SB", color:"#15803D", company:"Kram Software Solutions", tech:"Full Stack Developer", location:"Pune"},
+  {name:"Shruti Borde", ini:"SB", color:"#92400E", company:"Inditronics", tech:"Image Processing Intern", location:"Pune"},
+  {name:"Mahesh Patil", ini:"MP", color:"#1a3a5c", company:"Pub Mighty Inc", tech:"Software Developer", location:"Pune"},
+  {name:"Abhishek Kamble", ini:"AK", color:"#E8581A", company:"Honeywell", tech:"Software Developer", location:"Hyd"},
+  {name:"Mayur Wagh", ini:"MW", color:"#1D4ED8", company:"Techence IT Solutions", tech:"Andriod Developer", location:"Pune"},
+  {name:"Ruturaj Sawant", ini:"RS", color:"#7C3AED", company:"IP Websoft", tech:"Frontend Developer", location:"Pune"},
+  {name:"Omkar Vaidya", ini:"OV", color:"#059669", company:"TCS", tech:"Software Developer", location:"Pune"},
+  {name:"Tanmay Thorat", ini:"TT", color:"#B45309", company:"Tech Craftery", tech:"Full Stack Developer", location:"Pune"},
+  {name:"Prathmesh Labade", ini:"PL", color:"#0E7490", company:"Siemens", tech:"None", location:"Pune"},
+  {name:"Rameshwar Rathod", ini:"RR", color:"#9D174D", company:"Ecomatraix Global Pvt Ltd", tech:"None", location:"Pune"},
+  {name:"Tejashri Shelar", ini:"TS", color:"#374151", company:"Wipro", tech:"Software Developer", location:"Pune"},
+  {name:"Amarjeet Patil", ini:"AP", color:"#0F766E", company:"Cyperts Digital Solutions", tech:"Nodejs Developer", location:"Pune"},
+  {name:"Ashutosh Deore", ini:"AD", color:"#15803D", company:"DocBoyz", tech:"React.js and Laravel Intern", location:"Pune"},
+  {name:"Ravindra Gaikwad", ini:"RG", color:"#92400E", company:"OMX Technologies Pvt Ltd", tech:"Web Developer", location:"Pune"},
+  {name:"Pratik Pagare", ini:"PP", color:"#1a3a5c", company:"MMR", tech:"Web Developer", location:"Pune"},
+  {name:"Shivesh Borse", ini:"SB", color:"#E8581A", company:"Devanta Tech", tech:"MERN Stack Developer Intern", location:"Pune"},
+  {name:"Abhishek Gaikwad", ini:"AG", color:"#1D4ED8", company:"Devanta Tech", tech:"MERN Stack Developer Intern", location:"Pune"},
+  {name:"Vishal Mishra", ini:"VM", color:"#7C3AED", company:"Persistent Systems", tech:"Software Developer Intern", location:"Pune"},
+  {name:"Nikhil Choughule", ini:"NC", color:"#059669", company:"Persistent Systems", tech:"Software Developer Intern", location:"Pune"},
+  {name:"Satyajeet Patil", ini:"SP", color:"#B45309", company:"None", tech:"None", location:"Pune"},
+  {name:"Tushar Gudgewar", ini:"TG", color:"#0E7490", company:"LTIMindtree", tech:"Software Engineer", location:"Pune"},
+  {name:"Pratiksha Patil", ini:"PP", color:"#9D174D", company:"DocBoyz", tech:"React.js and Node.js Intern", location:"Pune"},
+  {name:"Tejas Tarse", ini:"TT", color:"#374151", company:"CredenTek Software Consultancy Pvt Ltd", tech:"React.js Intern", location:"Pune"},
+  {name:"Sarthak Avachat", ini:"SA", color:"#0F766E", company:"Innovateloop Solutions", tech:"Web Developer Intern", location:"Pune"},
+  {name:"Chetan Jagtap", ini:"CJ", color:"#15803D", company:"DocBoyz", tech:"React.js and Node.js Intern", location:"Pune"},
+];
+ 
+function renderStudents() {
+  const grid = document.getElementById('studentsGrid');
+  grid.innerHTML = '';
+  STUDENTS.forEach(s => {
+    const d = document.createElement('div');
+    d.className = 's-card';
+    d.innerHTML = `
+      <div class="s-card-top">
+        <div class="s-avatar" style="background:${s.color}">${s.ini}</div>
+        <div>
+          <div class="s-name">${s.name}</div>
+          <div class="s-course">${s.tech}</div>
+        </div>
+      </div>
+      <div class="s-card-body">
+        <div class="s-company-name">${s.company}</div>
+        <div class="s-role" style="display:flex;align-items:center;gap:6px;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="none" viewBox="0 0 24 24" stroke="#999" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          ${s.location}
+        </div>
+      </div>`;
+    grid.appendChild(d);
+  });
+}
+ 
+function showStudentsSection() {
+  const grid = document.getElementById('studentsGrid');
+  const text = document.getElementById('moreText');
+  const seeMore = document.getElementById('seeMoreWrap');
+  const seeLess = document.getElementById('seeLessWrap');
+ 
+  // Show message first
+  text.style.display = 'block';
+ 
+  // Then show grid
+  setTimeout(() => {
+    grid.style.display = 'grid';
+    grid.classList.add('show');
+  }, 300);
+ 
+  // Toggle buttons
+  seeMore.style.display = 'none';
+  seeLess.style.display = 'block';
+ 
+  // Scroll
+  text.scrollIntoView({ behavior: 'smooth' });
+ 
+  // Load students
+  if (grid.innerHTML.trim() === '') {
+    renderStudents();
+  }
+}
+ 
+function hideStudentsSection() {
+  const grid = document.getElementById('studentsGrid');
+  const text = document.getElementById('moreText');
+  const seeMore = document.getElementById('seeMoreWrap');
+  const seeLess = document.getElementById('seeLessWrap');
+ 
+  grid.classList.remove('show');
+ 
+  setTimeout(() => {
+    grid.style.display = 'none';
+    text.style.display = 'none';
+  }, 300);
+ 
+  seeMore.style.display = 'block';
+  seeLess.style.display = 'none';
+ 
+  document.getElementById('students').scrollIntoView({ behavior: 'smooth' });
+}
+// renderStudents();
+ 
+// ── ANIMATED COUNTERS ──
+function animCount(id, end, pre, suf, ms) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  let v = 0; const step = end / (ms / 16);
+  const t = setInterval(() => {
+    v = Math.min(v + step, end);
+    el.textContent = pre + Math.round(v) + suf;
+    if (v >= end) clearInterval(t);
+  }, 16);
+}
+ 
+const obs = new IntersectionObserver(entries => {
+  if (entries[0].isIntersecting) {
+    animCount('c1', 7000, '',  '+',    1400);
+    animCount('c2', 2000,  '',  '+',    1100);
+    animCount('c3', 3000,   '', '+', 1000);
+    animCount('c4', 2000,    '', '+', 1000);
+    animCount('c5', 2000,   '',  '+',    1000);
+    animCount('c6', 4000,   '',  '+',    1000);
+    animCount('c7', 90,   '',  '+%',    900);
+    obs.disconnect();
+  }
+}, { threshold: 0.3 });
+obs.observe(document.querySelector('.stats-bar'));
+</script>
+</body>
+</html>
